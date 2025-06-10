@@ -1,7 +1,7 @@
 
 # 🎓 Mind Meter
 
-## 1. Game Overview
+##  Game Overview
 
 **Title**: Mind Meter  
 **Genre**: Quiz, Educational  
@@ -13,7 +13,7 @@
 
 ---
 
-## 2. Gameplay
+##  Gameplay
 
 ### Core Gameplay Loop
 1. Player selects one of 8 subjects (e.g., English, Math, Science, etc.)
@@ -40,7 +40,7 @@
 
 ---
 
-## 3. Visual Design
+##  Visual Design
 
 **Art Style**: Minimalist  
 **Theme**:  
@@ -51,7 +51,7 @@
 
 ---
 
-## 4. Audio Design
+##  Audio Design
 
 - **Current Status**: Not yet implemented  
 - **Possible Ideas**:
@@ -61,7 +61,7 @@
 
 ---
 
-## 5. Technical Design
+##  Technical Design
 
 **Recommended Tech Stack**:
 - **Frontend**: HTML5, CSS3, JavaScript 
@@ -71,7 +71,7 @@
 
 ---
 
-## 6. Team Roles
+##  Team Roles
 
 | Name      | Role & Responsibilities |
 |-----------|--------------------------|
@@ -83,7 +83,7 @@
 
 ---
 
-## 7. Development Timeline
+##  Development Timeline
 
 | Week | Milestone |
 |------|-----------|
