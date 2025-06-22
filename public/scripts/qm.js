@@ -1,4 +1,6 @@
 export default class QuestionManager {
+  
+
   constructor(subject = null, level = null, isBossLevel = false) {
     this.subject = subject;
     this.level = level;
@@ -7,6 +9,7 @@ export default class QuestionManager {
     this.questions = [];
     this.currentIndex = 0;
     this.score = 0;
+    
   }
 
   async loadQuestions() {
@@ -24,19 +27,20 @@ export default class QuestionManager {
 
   async loadBossLevelQuestions() {
     const subjects = ['maths', 'phy', 'chem', 'bio', 'gk', 'it', 'english', 'geo'];
-    const classNum = this.level;
     const bossQuestions = [];
-
+  
     for (const subject of subjects) {
-      const path = `/questions/class_${classNum}/${subject}.json`;
+      const randomClass = Math.floor(Math.random() * 4) + 9; // 9, 10, 11, or 12
+      const path = `/questions/class_${randomClass}/${subject}.json`;
+  
       const response = await fetch(path);
       if (!response.ok) throw new Error(`Failed to load ${path}`);
+      
       const subjectQuestions = await response.json();
-
       const randomIndex = Math.floor(Math.random() * subjectQuestions.length);
+  
       bossQuestions.push(subjectQuestions[randomIndex]);
-    }
-
+    } 
     return bossQuestions;
   }
 
@@ -87,3 +91,4 @@ export default class QuestionManager {
     this.shuffleQuestions();
   }
 }
+console.log("qm.js loaded");
