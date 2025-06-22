@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Who is the first woman Prime Minister of India?",
+    "options": ["Indira Gandhi", "Sonia Gandhi", "Pratibha Patil", "Sushma Swaraj"],
+    "answer": "Indira Gandhi"
+  },
+  {
+    "question": "Which organ purifies our blood?",
+    "options": ["Kidney", "Lungs", "Liver", "Heart"],
+    "answer": "Kidney"
+  },
+  {
+    "question": "Which ocean is the largest?",
+    "options": ["Pacific", "Atlantic", "Indian", "Arctic"],
+    "answer": "Pacific"
+  },
+  {
+    "question": "Who invented the telephone?",
+    "options": ["Alexander Graham Bell", "Edison", "Newton", "Tesla"],
+    "answer": "Alexander Graham Bell"
+  },
+  {
+    "question": "What is the study of weather called?",
+    "options": ["Meteorology", "Geology", "Astronomy", "Biology"],
+    "answer": "Meteorology"
+  }
+]

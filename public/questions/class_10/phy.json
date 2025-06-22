@@ -1,0 +1,27 @@
+[
+  {
+    "question": "A concave lens always forms which type of image?",
+    "options": ["Virtual, erect, diminished", "Real, inverted, enlarged", "Real, erect", "Virtual, inverted"],
+    "answer": "Virtual, erect, diminished"
+  },
+  {
+    "question": "Ohm's law is represented as:",
+    "options": ["V = IR", "V = I/R", "R = VI", "I = VR"],
+    "answer": "V = IR"
+  },
+  {
+    "question": "What is the SI unit of resistivity?",
+    "options": ["Ohm-meter", "Ohm", "Volt", "Ampere"],
+    "answer": "Ohm-meter"
+  },
+  {
+    "question": "Which of the following is a renewable source of energy?",
+    "options": ["Solar", "Coal", "Petrol", "Natural gas"],
+    "answer": "Solar"
+  },
+  {
+    "question": "Which rule is used to find the direction of magnetic field around a current-carrying conductor?",
+    "options": ["Right-hand thumb rule", "Fleming's left-hand rule", "Faraday’s law", "Ohm’s law"],
+    "answer": "Right-hand thumb rule"
+  }
+]

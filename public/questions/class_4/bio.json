@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which gas do plants take in for photosynthesis?",
+    "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"],
+    "answer": "Carbon dioxide"
+  },
+  {
+    "question": "Bones and muscles form which system?",
+    "options": ["Skeletal system", "Respiratory system", "Digestive system", "Circulatory system"],
+    "answer": "Skeletal system"
+  },
+  {
+    "question": "Which part of the plant absorbs water?",
+    "options": ["Root", "Stem", "Flower", "Fruit"],
+    "answer": "Root"
+  },
+  {
+    "question": "Animals that eat both plants and animals are called:",
+    "options": ["Omnivores", "Herbivores", "Carnivores", "Insectivores"],
+    "answer": "Omnivores"
+  },
+  {
+    "question": "What is the function of the nose?",
+    "options": ["Smelling and breathing", "Seeing", "Hearing", "Eating"],
+    "answer": "Smelling and breathing"
+  }
+]

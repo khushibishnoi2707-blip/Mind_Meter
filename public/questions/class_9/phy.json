@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is the SI unit of acceleration?",
+    "options": ["m/s²", "m/s", "km/h", "N"],
+    "answer": "m/s²"
+  },
+  {
+    "question": "Newton's Second Law relates force, mass, and:",
+    "options": ["Acceleration", "Velocity", "Inertia", "Momentum"],
+    "answer": "Acceleration"
+  },
+  {
+    "question": "Which of the following is not a vector quantity?",
+    "options": ["Speed", "Velocity", "Force", "Acceleration"],
+    "answer": "Speed"
+  },
+  {
+    "question": "What is the formula for work done?",
+    "options": ["Force × Displacement", "Mass × Acceleration", "Power × Time", "Pressure × Volume"],
+    "answer": "Force × Displacement"
+  },
+  {
+    "question": "Which physical quantity is defined as the rate of doing work?",
+    "options": ["Power", "Force", "Energy", "Velocity"],
+    "answer": "Power"
+  }
+]

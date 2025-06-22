@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which part of the body helps us to see?",
+    "options": ["Eyes", "Ears", "Nose", "Legs"],
+    "answer": "Eyes"
+  },
+  {
+    "question": "What do plants need to grow?",
+    "options": ["Sunlight", "Plastic", "Stones", "Soap"],
+    "answer": "Sunlight"
+  },
+  {
+    "question": "Which of these is a fruit?",
+    "options": ["Apple", "Stone", "Spoon", "Cup"],
+    "answer": "Apple"
+  },
+  {
+    "question": "What do we breathe in?",
+    "options": ["Air", "Water", "Oil", "Juice"],
+    "answer": "Air"
+  },
+  {
+    "question": "Which animal says 'moo'?",
+    "options": ["Cow", "Dog", "Cat", "Horse"],
+    "answer": "Cow"
+  }
+]

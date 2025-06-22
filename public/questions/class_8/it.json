@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which of these is a function of the operating system?",
+    "options": ["Managing hardware", "Writing documents", "Printing pages", "Creating images"],
+    "answer": "Managing hardware"
+  },
+  {
+    "question": "Which one is an open-source operating system?",
+    "options": ["Linux", "Windows", "macOS", "iOS"],
+    "answer": "Linux"
+  },
+  {
+    "question": "Which language is used to style web pages?",
+    "options": ["CSS", "HTML", "JavaScript", "Python"],
+    "answer": "CSS"
+  },
+  {
+    "question": "Which protocol is used to send emails?",
+    "options": ["SMTP", "HTTP", "FTP", "TCP"],
+    "answer": "SMTP"
+  },
+  {
+    "question": "What is a firewall in computer networks?",
+    "options": ["Security system for networks", "Web browser", "Printer type", "Server software"],
+    "answer": "Security system for networks"
+  }
+]

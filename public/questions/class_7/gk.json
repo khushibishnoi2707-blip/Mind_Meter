@@ -1,0 +1,27 @@
+[
+  {
+    "question": "In which year did India gain independence?",
+    "options": ["1947", "1950", "1942", "1930"],
+    "answer": "1947"
+  },
+  {
+    "question": "Which is the largest desert in the world?",
+    "options": ["Sahara", "Gobi", "Thar", "Arctic"],
+    "answer": "Sahara"
+  },
+  {
+    "question": "Who wrote the Ramayana?",
+    "options": ["Valmiki", "Tulsidas", "Ved Vyasa", "Kalidasa"],
+    "answer": "Valmiki"
+  },
+  {
+    "question": "Which gas is most abundant in Earth's atmosphere?",
+    "options": ["Nitrogen", "Oxygen", "Carbon Dioxide", "Hydrogen"],
+    "answer": "Nitrogen"
+  },
+  {
+    "question": "Which is the hardest natural substance?",
+    "options": ["Diamond", "Gold", "Iron", "Quartz"],
+    "answer": "Diamond"
+  }
+]

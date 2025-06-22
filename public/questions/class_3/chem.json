@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is a mixture?",
+    "options": ["Two or more things mixed together", "Only one substance", "Pure water", "A gas"],
+    "answer": "Two or more things mixed together"
+  },
+  {
+    "question": "Which of these is a gas?",
+    "options": ["Oxygen", "Milk", "Salt", "Sugar"],
+    "answer": "Oxygen"
+  },
+  {
+    "question": "Which metal is used in cooking utensils?",
+    "options": ["Aluminium", "Wood", "Plastic", "Glass"],
+    "answer": "Aluminium"
+  },
+  {
+    "question": "Which of these changes state when heated?",
+    "options": ["Ice", "Stone", "Plastic ball", "Pencil"],
+    "answer": "Ice"
+  },
+  {
+    "question": "Which material is attracted to a magnet?",
+    "options": ["Iron", "Rubber", "Glass", "Wood"],
+    "answer": "Iron"
+  }
+]

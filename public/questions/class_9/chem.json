@@ -1,0 +1,27 @@
+[
+  {
+    "question": "The smallest unit of matter is:",
+    "options": ["Atom", "Molecule", "Electron", "Cell"],
+    "answer": "Atom"
+  },
+  {
+    "question": "Which of the following is a triatomic molecule?",
+    "options": ["O3", "O2", "N2", "H2"],
+    "answer": "O3"
+  },
+  {
+    "question": "Which technique is used to separate dyes in ink?",
+    "options": ["Chromatography", "Filtration", "Evaporation", "Decantation"],
+    "answer": "Chromatography"
+  },
+  {
+    "question": "What is the charge of an electron?",
+    "options": ["Negative", "Positive", "Neutral", "Double positive"],
+    "answer": "Negative"
+  },
+  {
+    "question": "Which law states that mass is conserved in a chemical reaction?",
+    "options": ["Law of conservation of mass", "Boyle’s law", "Ohm’s law", "Newton’s law"],
+    "answer": "Law of conservation of mass"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which structure in plant cells stores food and waste?",
+    "options": ["Vacuole", "Nucleus", "Chloroplast", "Mitochondria"],
+    "answer": "Vacuole"
+  },
+  {
+    "question": "Which of these is a connective tissue?",
+    "options": ["Blood", "Nerve", "Muscle", "Skin"],
+    "answer": "Blood"
+  },
+  {
+    "question": "Nervous tissue is made up of:",
+    "options": ["Neurons", "RBCs", "Muscle fibers", "Osteocytes"],
+    "answer": "Neurons"
+  },
+  {
+    "question": "Which of these is a plant hormone?",
+    "options": ["Auxin", "Insulin", "Estrogen", "Adrenaline"],
+    "answer": "Auxin"
+  },
+  {
+    "question": "What is the unit of heredity?",
+    "options": ["Gene", "Chromosome", "Cell", "Protein"],
+    "answer": "Gene"
+  }
+]

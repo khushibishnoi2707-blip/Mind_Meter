@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which of the following is an operating system?",
+    "options": ["Windows", "Photoshop", "PowerPoint", "MS Word"],
+    "answer": "Windows"
+  },
+  {
+    "question": "What does HTML stand for?",
+    "options": ["Hyper Text Markup Language", "High Text Machine Language", "Hyper Tool Markup Language", "High Transfer Markup Language"],
+    "answer": "Hyper Text Markup Language"
+  },
+  {
+    "question": "What is a spreadsheet used for?",
+    "options": ["Data calculation and analysis", "Drawing", "Writing documents", "Browsing internet"],
+    "answer": "Data calculation and analysis"
+  },
+  {
+    "question": "Which of these is NOT a search engine?",
+    "options": ["Google", "Bing", "Yahoo", "Excel"],
+    "answer": "Excel"
+  },
+  {
+    "question": "What is a URL?",
+    "options": ["Website address", "Image file", "File name", "Computer brand"],
+    "answer": "Website address"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "question": "Which of the following is a transitive verb?",
+    "options": ["Write", "Sleep", "Exist", "Cry"],
+    "answer": "Write"
+  },
+  {
+    "question": "Which of these is a complex sentence?",
+    "options": [
+      "Although it rained, we went out.",
+      "It rained heavily.",
+      "We went out and had fun.",
+      "It rained; we stayed home."
+    ],
+    "answer": "Although it rained, we went out."
+  },
+  {
+    "question": "Identify the figure of speech: 'The leaves danced in the wind.'",
+    "options": ["Personification", "Metaphor", "Simile", "Alliteration"],
+    "answer": "Personification"
+  },
+  {
+    "question": "What is the gerund in: 'Swimming is a good exercise.'?",
+    "options": ["Swimming", "is", "good", "exercise"],
+    "answer": "Swimming"
+  },
+  {
+    "question": "What is the mood of the sentence: 'If I were you, I would study harder.'?",
+    "options": ["Subjunctive", "Indicative", "Imperative", "Exclamatory"],
+    "answer": "Subjunctive"
+  }
+]

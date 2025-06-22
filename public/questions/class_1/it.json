@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which of these is a computer part?",
+    "options": ["Monitor", "Pencil", "Notebook", "Eraser"],
+    "answer": "Monitor"
+  },
+  {
+    "question": "Which device is used to type letters on a computer?",
+    "options": ["Keyboard", "Mouse", "Monitor", "Speaker"],
+    "answer": "Keyboard"
+  },
+  {
+    "question": "Which of these can be used to play music?",
+    "options": ["Speaker", "Printer", "Scanner", "Pen drive"],
+    "answer": "Speaker"
+  },
+  {
+    "question": "Which part of the computer shows pictures?",
+    "options": ["Monitor", "CPU", "Mouse", "Keyboard"],
+    "answer": "Monitor"
+  },
+  {
+    "question": "Which of the following is used to move the cursor?",
+    "options": ["Mouse", "CPU", "Speaker", "Printer"],
+    "answer": "Mouse"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is 9 × 3?",
+    "options": ["27", "18", "21", "24"],
+    "answer": "27"
+  },
+  {
+    "question": "What is 30 ÷ 5?",
+    "options": ["6", "5", "4", "7"],
+    "answer": "6"
+  },
+  {
+    "question": "What is the square of 4?",
+    "options": ["16", "12", "14", "10"],
+    "answer": "16"
+  },
+  {
+    "question": "What is 25 + 17?",
+    "options": ["42", "41", "43", "40"],
+    "answer": "42"
+  },
+  {
+    "question": "What is 100 - 55?",
+    "options": ["45", "50", "40", "55"],
+    "answer": "45"
+  }
+]

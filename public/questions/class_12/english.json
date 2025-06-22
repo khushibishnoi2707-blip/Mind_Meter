@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Which sentence contains a misplaced modifier?",
+    "options": [
+      "Running to catch the train, my bag fell.",
+      "I ran to catch the train and dropped my bag.",
+      "My bag fell while I was running.",
+      "I dropped my bag while running for the train."
+    ],
+    "answer": "Running to catch the train, my bag fell."
+  },
+  {
+    "question": "What is the literary term for the repetition of consonant sounds at the beginning of words?",
+    "options": ["Alliteration", "Assonance", "Personification", "Irony"],
+    "answer": "Alliteration"
+  },
+  {
+    "question": "Which tense is used in the sentence: 'She will have completed the project by tomorrow.'?",
+    "options": ["Future perfect", "Future continuous", "Present perfect", "Past perfect"],
+    "answer": "Future perfect"
+  },
+  {
+    "question": "Choose the sentence with correct parallel structure:",
+    "options": [
+      "He likes running, swimming, and to bike.",
+      "He likes running, swimming, and biking.",
+      "He likes running, to swim, and biking.",
+      "He likes to run, swim, and biking."
+    ],
+    "answer": "He likes running, swimming, and biking."
+  },
+  {
+    "question": "Which is the best definition of 'satire'?",
+    "options": [
+      "Use of humor to criticize",
+      "A tragic story",
+      "A love poem",
+      "A fantasy tale"
+    ],
+    "answer": "Use of humor to criticize"
+  }
+]

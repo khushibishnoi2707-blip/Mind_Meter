@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Simplify: 4(3x - 2) + 2x",
+    "options": ["14x - 8", "12x + 2", "10x - 8", "8x - 6"],
+    "answer": "14x - 8"
+  },
+  {
+    "question": "What is the area of a triangle with base 10 cm and height 5 cm?",
+    "options": ["25 cm²", "30 cm²", "50 cm²", "20 cm²"],
+    "answer": "25 cm²"
+  },
+  {
+    "question": "What is the sum of the interior angles of a pentagon?",
+    "options": ["540°", "360°", "720°", "450°"],
+    "answer": "540°"
+  },
+  {
+    "question": "Solve: 2x + 5 = 19",
+    "options": ["x = 7", "x = 6", "x = 8", "x = 5"],
+    "answer": "x = 7"
+  },
+  {
+    "question": "Find the value of: (-3) × 4 × (-2)",
+    "options": ["24", "-24", "12", "-12"],
+    "answer": "24"
+  }
+]

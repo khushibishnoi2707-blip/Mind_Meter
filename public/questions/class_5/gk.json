@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Mars", "Venus", "Mercury", "Saturn"],
+    "answer": "Mars"
+  },
+  {
+    "question": "What is the capital of the United States?",
+    "options": ["Washington, D.C.", "New York", "Los Angeles", "Chicago"],
+    "answer": "Washington, D.C."
+  },
+  {
+    "question": "Who discovered gravity?",
+    "options": ["Isaac Newton", "Albert Einstein", "Galileo", "Faraday"],
+    "answer": "Isaac Newton"
+  },
+  {
+    "question": "Which country has the largest population?",
+    "options": ["India", "China", "USA", "Russia"],
+    "answer": "China"
+  },
+  {
+    "question": "What is the currency of Japan?",
+    "options": ["Yen", "Dollar", "Won", "Rupee"],
+    "answer": "Yen"
+  }
+]

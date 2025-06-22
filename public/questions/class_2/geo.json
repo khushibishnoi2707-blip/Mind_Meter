@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which is the hottest place among the following?",
+    "options": ["Desert", "Mountain", "Forest", "River"],
+    "answer": "Desert"
+  },
+  {
+    "question": "What is the top of a mountain called?",
+    "options": ["Peak", "Base", "River", "Valley"],
+    "answer": "Peak"
+  },
+  {
+    "question": "Which water body is smaller than a sea?",
+    "options": ["Lake", "Ocean", "Glacier", "Bay"],
+    "answer": "Lake"
+  },
+  {
+    "question": "What is found at the center of the Earth?",
+    "options": ["Core", "Mantle", "Crust", "Water"],
+    "answer": "Core"
+  },
+  {
+    "question": "Which direction is opposite to North?",
+    "options": ["South", "East", "West", "Up"],
+    "answer": "South"
+  }
+]

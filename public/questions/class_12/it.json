@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which programming paradigm does Python support?",
+    "options": ["Object-oriented & procedural", "Only procedural", "Only functional", "Only scripting"],
+    "answer": "Object-oriented & procedural"
+  },
+  {
+    "question": "What is Big Data?",
+    "options": ["Extremely large data sets", "Small data files", "Simple Excel sheets", "Antivirus software"],
+    "answer": "Extremely large data sets"
+  },
+  {
+    "question": "Which type of AI system mimics the human brain?",
+    "options": ["Neural networks", "Expert systems", "Search engines", "Decision trees"],
+    "answer": "Neural networks"
+  },
+  {
+    "question": "Which of the following is a NoSQL database?",
+    "options": ["MongoDB", "MySQL", "Oracle", "SQLite"],
+    "answer": "MongoDB"
+  },
+  {
+    "question": "Which language is primarily used for data analysis and machine learning?",
+    "options": ["Python", "C", "Java", "HTML"],
+    "answer": "Python"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is the main function of the CPU?",
+    "options": ["Process data", "Display output", "Store data", "Scan documents"],
+    "answer": "Process data"
+  },
+  {
+    "question": "Which is an example of application software?",
+    "options": ["MS Word", "Windows", "Linux", "BIOS"],
+    "answer": "MS Word"
+  },
+  {
+    "question": "What does HTTP stand for?",
+    "options": ["HyperText Transfer Protocol", "Hyper Tool Transfer Protocol", "Home Text Transfer Protocol", "Hyper Terminal Transfer Program"],
+    "answer": "HyperText Transfer Protocol"
+  },
+  {
+    "question": "Which of the following is not a programming language?",
+    "options": ["Python", "Java", "C++", "Google"],
+    "answer": "Google"
+  },
+  {
+    "question": "What is phishing?",
+    "options": ["Fake attempt to steal data", "Typing error", "Data backup", "Cloud service"],
+    "answer": "Fake attempt to steal data"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which of the following is an element?",
+    "options": ["Oxygen", "Water", "Salt", "Milk"],
+    "answer": "Oxygen"
+  },
+  {
+    "question": "Which metal is liquid at room temperature?",
+    "options": ["Mercury", "Iron", "Aluminum", "Copper"],
+    "answer": "Mercury"
+  },
+  {
+    "question": "Which acid is found in lemon?",
+    "options": ["Citric acid", "Sulfuric acid", "Hydrochloric acid", "Acetic acid"],
+    "answer": "Citric acid"
+  },
+  {
+    "question": "Which non-metal is essential for life?",
+    "options": ["Oxygen", "Nitrogen", "Helium", "Chlorine"],
+    "answer": "Oxygen"
+  },
+  {
+    "question": "Which gas is used in fire extinguishers?",
+    "options": ["Carbon dioxide", "Oxygen", "Hydrogen", "Nitrogen"],
+    "answer": "Carbon dioxide"
+  }
+]
