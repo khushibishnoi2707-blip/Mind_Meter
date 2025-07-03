@@ -1,10 +1,12 @@
+
+
 export default class MainMenuScene extends Phaser.Scene {
   constructor() {
     super('MainMenuScene');
   }
 
   preload() {
-    this.load.image('background', 'assets/background.png');
+    this.load.image('background', '/assets/background.png');
   }
 
   create() {
