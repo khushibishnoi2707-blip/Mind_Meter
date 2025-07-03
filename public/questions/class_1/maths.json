@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is 1 + 1?",
+    "options": ["2", "3", "4", "5"],
+    "answer": "2"
+  },
+  {
+    "question": "What is 3 - 1?",
+    "options": ["2", "1", "4", "0"],
+    "answer": "2"
+  },
+  {
+    "question": "What is 2 + 3?",
+    "options": ["5", "4", "3", "6"],
+    "answer": "5"
+  },
+  {
+    "question": "What comes after 4?",
+    "options": ["5", "3", "6", "7"],
+    "answer": "5"
+  },
+  {
+    "question": "What is 5 - 2?",
+    "options": ["3", "2", "4", "1"],
+    "answer": "3"
+  }
+]

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hello</h1>
+    <script type="module">
+        import QuestionManager from '/scripts/qm.js';
+      
+        const qm = new QuestionManager('maths', 6, false);
+      
+       
+        qm.loadQuestions().then(() => {
+          console.log('Questions loaded:', qm.questions);
+          
+          const question = qm.getCurrentQuestion();
+          console.log('First question:', question.question);
+      
+          const selectedOption = prompt('Choose an answer: ' + question.options.join(', '));
+          const result = qm.checkAnswer(selectedOption);
+          alert(result ? 'Correct!' : 'Wrong!');
+      
+          console.log('Current score:', qm.getScore());
+        }).catch(err => {
+          console.error('Error loading questions:', err);
+        });
+    </script>
+
+    <div id="question"></div>
+    <div id="options"></div>
+</body>
+</html>

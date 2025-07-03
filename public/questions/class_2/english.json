@@ -1,0 +1,32 @@
+[
+  {
+    "question": "Choose the noun in this sentence: 'The boy is playing.'",
+    "options": ["boy", "is", "playing", "the"],
+    "answer": "boy"
+  },
+  {
+    "question": "What is the plural of 'apple'?",
+    "options": ["apples", "appless", "applees", "apple"],
+    "answer": "apples"
+  },
+  {
+    "question": "What is the correct spelling?",
+    "options": ["frut", "froot", "fruit", "froote"],
+    "answer": "fruit"
+  },
+  {
+    "question": "Which word is an action word?",
+    "options": ["Jump", "Table", "Chair", "Pen"],
+    "answer": "Jump"
+  },
+  {
+    "question": "Which sentence is correct?",
+    "options": [
+      "He play with toys.",
+      "He plays with toys.",
+      "He played with toys.",
+      "He playing with toys."
+    ],
+    "answer": "He plays with toys."
+  }
+]

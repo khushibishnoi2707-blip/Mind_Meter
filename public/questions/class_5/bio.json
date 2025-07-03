@@ -1,0 +1,27 @@
+[
+  {
+    "question": "The brain is protected by the:",
+    "options": ["Skull", "Ribs", "Spine", "Lungs"],
+    "answer": "Skull"
+  },
+  {
+    "question": "Which system helps in digestion?",
+    "options": ["Digestive system", "Nervous system", "Respiratory system", "Excretory system"],
+    "answer": "Digestive system"
+  },
+  {
+    "question": "What is the green pigment in plants called?",
+    "options": ["Chlorophyll", "Hemoglobin", "Melanin", "Keratin"],
+    "answer": "Chlorophyll"
+  },
+  {
+    "question": "Which part of the body removes waste?",
+    "options": ["Kidneys", "Lungs", "Heart", "Stomach"],
+    "answer": "Kidneys"
+  },
+  {
+    "question": "Which of the following is a vertebrate?",
+    "options": ["Frog", "Earthworm", "Snail", "Jellyfish"],
+    "answer": "Frog"
+  }
+]

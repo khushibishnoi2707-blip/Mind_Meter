@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What do we call objects that give off light?",
+    "options": ["Light sources", "Mirrors", "Shadows", "Screens"],
+    "answer": "Light sources"
+  },
+  {
+    "question": "Which of these is magnetic?",
+    "options": ["Iron nail", "Plastic cup", "Wood stick", "Paper"],
+    "answer": "Iron nail"
+  },
+  {
+    "question": "What causes a shadow?",
+    "options": ["Blocking light", "Making sound", "Pouring water", "Using mirrors"],
+    "answer": "Blocking light"
+  },
+  {
+    "question": "Which sense is used to hear?",
+    "options": ["Hearing", "Sight", "Taste", "Smell"],
+    "answer": "Hearing"
+  },
+  {
+    "question": "Which of these moves with a push?",
+    "options": ["Toy car", "Table", "House", "Wall"],
+    "answer": "Toy car"
+  }
+]

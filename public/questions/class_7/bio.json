@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is the function of red blood cells?",
+    "options": ["Carry oxygen", "Fight diseases", "Make enzymes", "Filter blood"],
+    "answer": "Carry oxygen"
+  },
+  {
+    "question": "Which plant part is responsible for reproduction?",
+    "options": ["Flower", "Leaf", "Stem", "Root"],
+    "answer": "Flower"
+  },
+  {
+    "question": "Which organism is both autotrophic and heterotrophic?",
+    "options": ["Euglena", "Mushroom", "Frog", "Fish"],
+    "answer": "Euglena"
+  },
+  {
+    "question": "Sweat glands are part of which system?",
+    "options": ["Integumentary", "Respiratory", "Digestive", "Circulatory"],
+    "answer": "Integumentary"
+  },
+  {
+    "question": "Which process helps in removal of excess water through leaves?",
+    "options": ["Transpiration", "Respiration", "Condensation", "Photosynthesis"],
+    "answer": "Transpiration"
+  }
+]

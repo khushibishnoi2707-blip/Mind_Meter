@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is 134 + 289?",
+    "options": ["423", "424", "422", "413"],
+    "answer": "423"
+  },
+  {
+    "question": "What is the product of 12 × 6?",
+    "options": ["72", "68", "76", "66"],
+    "answer": "72"
+  },
+  {
+    "question": "Round 476 to the nearest hundred.",
+    "options": ["500", "470", "400", "480"],
+    "answer": "500"
+  },
+  {
+    "question": "How many sides does a hexagon have?",
+    "options": ["6", "5", "8", "4"],
+    "answer": "6"
+  },
+  {
+    "question": "What is the quotient of 144 ÷ 12?",
+    "options": ["12", "14", "10", "11"],
+    "answer": "12"
+  }
+]

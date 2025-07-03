@@ -1,0 +1,37 @@
+[
+  {
+    "question": "Identify the passive voice form: 'The dog chased the cat.'",
+    "options": [
+      "The cat was chased by the dog.",
+      "The dog was chasing the cat.",
+      "The dog had chased the cat.",
+      "The cat chased the dog."
+    ],
+    "answer": "The cat was chased by the dog."
+  },
+  {
+    "question": "Which word is a conjunction?",
+    "options": ["Although", "Happily", "Elephant", "Quick"],
+    "answer": "Although"
+  },
+  {
+    "question": "What does the root 'tele' mean?",
+    "options": ["Distance", "Time", "Light", "Sound"],
+    "answer": "Distance"
+  },
+  {
+    "question": "Choose the correct sentence in reported speech:",
+    "options": [
+      "He said that he was tired.",
+      "He said he is tired.",
+      "He said, 'he is tired.'",
+      "He said he tired."
+    ],
+    "answer": "He said that he was tired."
+  },
+  {
+    "question": "Which suffix changes a verb into a noun?",
+    "options": ["-ment", "-ing", "-ed", "-s"],
+    "answer": "-ment"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which crop is known as a 'Zaid' crop in India?",
+    "options": ["Watermelon", "Wheat", "Rice", "Mustard"],
+    "answer": "Watermelon"
+  },
+  {
+    "question": "Which dam is built on the Sutlej River?",
+    "options": ["Bhakra Nangal Dam", "Hirakud Dam", "Tehri Dam", "Sardar Sarovar Dam"],
+    "answer": "Bhakra Nangal Dam"
+  },
+  {
+    "question": "Which Indian state has the highest forest cover by area?",
+    "options": ["Madhya Pradesh", "Arunachal Pradesh", "Chhattisgarh", "Odisha"],
+    "answer": "Madhya Pradesh"
+  },
+  {
+    "question": "Which of the following is a non-conventional source of energy?",
+    "options": ["Solar energy", "Coal", "Petroleum", "Natural gas"],
+    "answer": "Solar energy"
+  },
+  {
+    "question": "What is 'Gross Domestic Product' (GDP) a measure of?",
+    "options": ["Total value of goods and services", "Export volume", "Tax revenue", "Inflation rate"],
+    "answer": "Total value of goods and services"
+  }
+]

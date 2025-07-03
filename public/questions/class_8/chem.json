@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which gas turns lime water milky?",
+    "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"],
+    "answer": "Carbon dioxide"
+  },
+  {
+    "question": "Which metal reacts with water to produce hydrogen gas?",
+    "options": ["Sodium", "Gold", "Silver", "Copper"],
+    "answer": "Sodium"
+  },
+  {
+    "question": "What is formed when an acid reacts with a base?",
+    "options": ["Salt and water", "Gas", "Metal", "Alcohol"],
+    "answer": "Salt and water"
+  },
+  {
+    "question": "The pH scale ranges from:",
+    "options": ["0 to 14", "1 to 10", "10 to 20", "1 to 100"],
+    "answer": "0 to 14"
+  },
+  {
+    "question": "What is the chemical formula of common salt?",
+    "options": ["NaCl", "HCl", "CO2", "KOH"],
+    "answer": "NaCl"
+  }
+]

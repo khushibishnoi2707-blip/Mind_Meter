@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is the primary cause of ocean currents?",
+    "options": ["Wind", "Rainfall", "Earthquake", "Volcano"],
+    "answer": "Wind"
+  },
+  {
+    "question": "Which region of India receives the highest rainfall?",
+    "options": ["Mawsynram", "Cherrapunji", "Mumbai", "Darjeeling"],
+    "answer": "Mawsynram"
+  },
+  {
+    "question": "Which natural disaster is measured using the Richter scale?",
+    "options": ["Earthquake", "Tsunami", "Flood", "Cyclone"],
+    "answer": "Earthquake"
+  },
+  {
+    "question": "Which of the following is a man-made resource?",
+    "options": ["Plastic", "Coal", "Water", "Forest"],
+    "answer": "Plastic"
+  },
+  {
+    "question": "What is the main function of the ozone layer?",
+    "options": ["Protects from UV rays", "Provides oxygen", "Causes rainfall", "Maintains temperature"],
+    "answer": "Protects from UV rays"
+  }
+]

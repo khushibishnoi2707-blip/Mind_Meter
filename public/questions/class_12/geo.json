@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which type of settlement is commonly found in rural areas?",
+    "options": ["Clustered", "Urban", "Isolated", "Compact"],
+    "answer": "Clustered"
+  },
+  {
+    "question": "What is the primary purpose of remote sensing in geography?",
+    "options": ["Collect data from a distance", "Conduct interviews", "Draw political maps", "Grow crops"],
+    "answer": "Collect data from a distance"
+  },
+  {
+    "question": "Which economic activity involves transformation of raw materials?",
+    "options": ["Secondary", "Primary", "Tertiary", "Quaternary"],
+    "answer": "Secondary"
+  },
+  {
+    "question": "Which index measures gender disparity in development?",
+    "options": ["Gender Inequality Index", "Human Development Index", "GNP", "Literacy Rate"],
+    "answer": "Gender Inequality Index"
+  },
+  {
+    "question": "Which Indian port handles the highest volume of cargo?",
+    "options": ["Kandla", "Mumbai", "Chennai", "Kolkata"],
+    "answer": "Kandla"
+  }
+]

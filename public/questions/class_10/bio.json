@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which gas is produced during photosynthesis?",
+    "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Methane"],
+    "answer": "Oxygen"
+  },
+  {
+    "question": "Which organelle is known as the powerhouse of the cell?",
+    "options": ["Mitochondria", "Nucleus", "Ribosome", "Golgi body"],
+    "answer": "Mitochondria"
+  },
+  {
+    "question": "DNA is found in the:",
+    "options": ["Nucleus", "Ribosome", "Cytoplasm", "Cell wall"],
+    "answer": "Nucleus"
+  },
+  {
+    "question": "Which disease is caused by deficiency of insulin?",
+    "options": ["Diabetes", "Asthma", "Typhoid", "Anemia"],
+    "answer": "Diabetes"
+  },
+  {
+    "question": "In humans, sex is determined by which chromosome pair?",
+    "options": ["23rd", "1st", "21st", "10th"],
+    "answer": "23rd"
+  }
+]

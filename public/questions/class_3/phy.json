@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which tool shows direction?",
+    "options": ["Compass", "Clock", "Thermometer", "Ruler"],
+    "answer": "Compass"
+  },
+  {
+    "question": "Which of these is a non-luminous object?",
+    "options": ["Moon", "Bulb", "Candle", "Sun"],
+    "answer": "Moon"
+  },
+  {
+    "question": "What is needed to make an object move?",
+    "options": ["Force", "Air", "Light", "Sound"],
+    "answer": "Force"
+  },
+  {
+    "question": "What makes sound?",
+    "options": ["Vibrations", "Light", "Water", "Heat"],
+    "answer": "Vibrations"
+  },
+  {
+    "question": "Which is a conductor of electricity?",
+    "options": ["Copper", "Plastic", "Wood", "Rubber"],
+    "answer": "Copper"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What helps you to see things around you?",
+    "options": ["Light", "Sound", "Water", "Wind"],
+    "answer": "Light"
+  },
+  {
+    "question": "Which object rolls easily?",
+    "options": ["Ball", "Book", "Box", "Chair"],
+    "answer": "Ball"
+  },
+  {
+    "question": "Which of these is a source of light?",
+    "options": ["Sun", "Fan", "Mirror", "Cloud"],
+    "answer": "Sun"
+  },
+  {
+    "question": "What do we use to hear sounds?",
+    "options": ["Ears", "Eyes", "Nose", "Tongue"],
+    "answer": "Ears"
+  },
+  {
+    "question": "Which of these floats on water?",
+    "options": ["Wood", "Stone", "Iron", "Glass"],
+    "answer": "Wood"
+  }
+]

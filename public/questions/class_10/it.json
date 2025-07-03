@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which markup language is used for structuring data on the web?",
+    "options": ["HTML", "Java", "Python", "C++"],
+    "answer": "HTML"
+  },
+  {
+    "question": "What is the main function of an IP address?",
+    "options": ["Identify devices on a network", "Store documents", "Run programs", "Print pages"],
+    "answer": "Identify devices on a network"
+  },
+  {
+    "question": "Which type of memory is non-volatile and permanent?",
+    "options": ["ROM", "RAM", "Cache", "Register"],
+    "answer": "ROM"
+  },
+  {
+    "question": "Which command is used to check network connectivity in Command Prompt?",
+    "options": ["ping", "run", "ipconfig", "open"],
+    "answer": "ping"
+  },
+  {
+    "question": "Which of these is used for version control in software development?",
+    "options": ["Git", "Node.js", "JDK", "Android Studio"],
+    "answer": "Git"
+  }
+]

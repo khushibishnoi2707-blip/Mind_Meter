@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which Indian was the first to win a Nobel Prize?",
+    "options": ["Rabindranath Tagore", "C.V. Raman", "Mother Teresa", "Kailash Satyarthi"],
+    "answer": "Rabindranath Tagore"
+  },
+  {
+    "question": "What is the chemical formula of water?",
+    "options": ["H2O", "O2", "CO2", "NaCl"],
+    "answer": "H2O"
+  },
+  {
+    "question": "Who painted the Mona Lisa?",
+    "options": ["Leonardo da Vinci", "Picasso", "Michelangelo", "Rembrandt"],
+    "answer": "Leonardo da Vinci"
+  },
+  {
+    "question": "Which country is known as the Land of Thousand Lakes?",
+    "options": ["Finland", "Sweden", "Norway", "Iceland"],
+    "answer": "Finland"
+  },
+  {
+    "question": "What does GDP stand for?",
+    "options": ["Gross Domestic Product", "Global Domestic Power", "Gross Domestic Profit", "General Duty Price"],
+    "answer": "Gross Domestic Product"
+  }
+]

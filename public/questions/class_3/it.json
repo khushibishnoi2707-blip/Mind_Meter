@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is used to connect to the internet?",
+    "options": ["Modem", "Printer", "Scanner", "CPU"],
+    "answer": "Modem"
+  },
+  {
+    "question": "Which software is used to write texts?",
+    "options": ["Word processor", "Paint", "Browser", "Calculator"],
+    "answer": "Word processor"
+  },
+  {
+    "question": "What is an example of an output device?",
+    "options": ["Speaker", "Mouse", "Keyboard", "Scanner"],
+    "answer": "Speaker"
+  },
+  {
+    "question": "Which of these is a type of computer?",
+    "options": ["Laptop", "Pen", "Monitor", "Plug"],
+    "answer": "Laptop"
+  },
+  {
+    "question": "What is the use of a browser?",
+    "options": ["To visit websites", "To draw pictures", "To write emails", "To type documents"],
+    "answer": "To visit websites"
+  }
+]

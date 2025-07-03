@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which ocean is the largest?",
+    "options": ["Pacific", "Atlantic", "Indian", "Arctic"],
+    "answer": "Pacific"
+  },
+  {
+    "question": "What is the name of the imaginary line that divides the Earth into the Northern and Southern Hemispheres?",
+    "options": ["Equator", "Tropic of Cancer", "Prime Meridian", "Latitude"],
+    "answer": "Equator"
+  },
+  {
+    "question": "Which country has the largest population?",
+    "options": ["India", "China", "USA", "Indonesia"],
+    "answer": "China"
+  },
+  {
+    "question": "What do we call rain that falls due to mountains forcing air to rise?",
+    "options": ["Orographic rain", "Cyclonic rain", "Convectional rain", "Acid rain"],
+    "answer": "Orographic rain"
+  },
+  {
+    "question": "Which instrument is used to measure earthquakes?",
+    "options": ["Seismograph", "Barometer", "Thermometer", "Hygrometer"],
+    "answer": "Seismograph"
+  }
+]

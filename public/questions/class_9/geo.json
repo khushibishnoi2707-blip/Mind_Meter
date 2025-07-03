@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is the Tropic of Cancer's approximate latitude?",
+    "options": ["23.5°N", "0°", "66.5°N", "90°N"],
+    "answer": "23.5°N"
+  },
+  {
+    "question": "Which soil is best for growing cotton?",
+    "options": ["Black soil", "Red soil", "Alluvial soil", "Laterite soil"],
+    "answer": "Black soil"
+  },
+  {
+    "question": "Which state in India is the largest producer of coal?",
+    "options": ["Jharkhand", "Odisha", "Chhattisgarh", "West Bengal"],
+    "answer": "Jharkhand"
+  },
+  {
+    "question": "Which process forms sedimentary rocks?",
+    "options": ["Deposition and compaction", "Cooling of lava", "Crystallization", "Melting"],
+    "answer": "Deposition and compaction"
+  },
+  {
+    "question": "Which Indian river is known as 'Dakshina Ganga'?",
+    "options": ["Godavari", "Narmada", "Krishna", "Kaveri"],
+    "answer": "Godavari"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which sense organ helps us to hear?",
+    "options": ["Ears", "Eyes", "Nose", "Tongue"],
+    "answer": "Ears"
+  },
+  {
+    "question": "Which of these is a part of a plant?",
+    "options": ["Leaf", "Bone", "Lung", "Nail"],
+    "answer": "Leaf"
+  },
+  {
+    "question": "Which animal has a long neck?",
+    "options": ["Giraffe", "Dog", "Tiger", "Cat"],
+    "answer": "Giraffe"
+  },
+  {
+    "question": "What do we drink to stay healthy?",
+    "options": ["Water", "Ink", "Paint", "Oil"],
+    "answer": "Water"
+  },
+  {
+    "question": "Which of these is a healthy habit?",
+    "options": ["Brushing teeth", "Skipping meals", "Not sleeping", "Eating junk only"],
+    "answer": "Brushing teeth"
+  }
+]

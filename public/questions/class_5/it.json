@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which is NOT a type of software?",
+    "options": ["Hardware", "System software", "Application software", "Utility software"],
+    "answer": "Hardware"
+  },
+  {
+    "question": "What is a computer virus?",
+    "options": ["Malicious software", "Anti-virus", "Printer problem", "Password"],
+    "answer": "Malicious software"
+  },
+  {
+    "question": "Which device connects multiple computers in a network?",
+    "options": ["Router", "Printer", "Mouse", "CPU"],
+    "answer": "Router"
+  },
+  {
+    "question": "What is the shortcut to copy text in Windows?",
+    "options": ["Ctrl + C", "Ctrl + V", "Ctrl + X", "Ctrl + Z"],
+    "answer": "Ctrl + C"
+  },
+  {
+    "question": "What is cloud storage?",
+    "options": ["Online data storage", "Cloud picture tool", "Weather app", "Storage in CD"],
+    "answer": "Online data storage"
+  }
+]
