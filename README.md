@@ -78,7 +78,7 @@
 | **Mahit Singh**     | Data management, saving/loading game state, organizing questions |
 | **Manish Gupta**   | Game logic, question system, level progression |
 | **Sarvjeet Sambyal** | Subject & level scenes, level completion indicators |
-| **Karan Singh**    | MCQ scene setup, connecting UI buttons to logic |
+| **Karan Singh**    | MCQ scene setup |
 | **Khushi**   | UI/UX design, user interaction polish |
 
 ---
@@ -87,10 +87,12 @@
 
 | Week | Milestone |
 |------|-----------|
-| 1    |  |
-| 2    |  |
-| 3    |  |
-| 4    |  |
+| 1    | Assignment of roles, data management |
+| 2    | Questions gathering, scoring rules |
+| 3    | UI/UX design, framework |
+| 4    | Boss level implementation, full gameplay loop |
+| 5    |  |
+| 6    |  |
 
 ---
 
