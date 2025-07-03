@@ -1,23 +1,16 @@
 import QuestionManager from '../scripts/qm.js';
 import gameState from '../scripts/gameState.js';
 
-
 export default class GameplayScene extends Phaser.Scene {
   constructor() {
     super('GameplayScene');
     this.qm = null;
     this.optionButtons = [];
+    this.questionText = null;
   }
 
-  async init(data) {
-    const { subject, level, isBoss = false } = data;
-    gameState.setLevel(subject, level, isBoss);
-    this.subject = subject || 'Boss Mode';
-    this.level = level || 1;
-
-    this.qm = new QuestionManager(subject, level, isBoss);
-    await this.qm.loadQuestions();
-    this.currentQuestion = this.qm.getCurrentQuestion();
+  init(data) {
+    gameState.setLevel(data.subject, data.level, data.isBoss || false);
   }
 
   preload() {
@@ -25,13 +18,38 @@ export default class GameplayScene extends Phaser.Scene {
     this.load.image('blackboard', '/assets/blackboard.png');
   }
 
-  create() {
+  async create() {
     const { width, height } = this.sys.game.config;
+    const { subject, level, isBoss } = gameState;
 
+    this.qm = new QuestionManager(subject, level, isBoss);
+    try {
+      await this.qm.loadQuestions();
+      this.qm.reset();
+    } catch (err) {
+      console.error('❌ Error loading questions:', err);
+      this.add.text(width / 2, height / 2, 'Failed to load questions.', {
+        fontSize: '32px', fill: '#ff0000'
+      }).setOrigin(0.5);
+      return;
+    }
+
+    this.currentQuestion = this.qm.getCurrentQuestion();
+    console.log("Loaded question object:", this.currentQuestion);
+    if (!this.currentQuestion) {
+      console.warn('⚠ No question loaded');
+      this.add.text(width / 2, height / 2, 'No questions available.', {
+        fontSize: '32px', fill: '#ff0000'
+      }).setOrigin(0.5);
+      return;
+    }
+
+    // Background
     this.add.image(0, 0, 'background').setOrigin(0).setDisplaySize(width, height);
     this.add.image(width / 2, height * 0.45, 'blackboard').setDisplaySize(1400, 700).setOrigin(0.5);
 
-    this.add.text(width / 2, height * 0.12, `📘 ${this.subject} – Class ${this.level}`, {
+    // Title
+    this.add.text(width / 2, height * 0.12, `📘 ${subject} – Class ${level}`, {
       fontSize: '44px',
       fill: '#ffffff',
       fontFamily: 'Special Elite',
@@ -39,6 +57,7 @@ export default class GameplayScene extends Phaser.Scene {
       strokeThickness: 5
     }).setOrigin(0.5);
 
+    // Back Button
     const back = this.add.text(60, height * 0.12, '← Back', {
       fontSize: '26px',
       fill: '#ffffff',
@@ -48,9 +67,10 @@ export default class GameplayScene extends Phaser.Scene {
     }).setOrigin(0, 0.5).setInteractive({ useHandCursor: true });
 
     back.on('pointerdown', () => {
-      this.scene.start('LevelSelectionScene', { subject: this.subject });
+      this.scene.start('LevelSelectionScene', { subject });
     });
 
+    // Question Text
     this.questionText = this.add.text(width / 2, height * 0.30, '', {
       fontSize: '36px',
       fill: '#ffffff',
@@ -61,13 +81,19 @@ export default class GameplayScene extends Phaser.Scene {
       wordWrap: { width: 1200 }
     }).setOrigin(0.5);
 
+    // Option Buttons
     this.createOptionButtons();
 
-    // Show the first question
-    this.displayQuestion(this.currentQuestion);
+    this.time.delayedCall(50, () => {
+      this.displayQuestion(this.currentQuestion);
+    });
+
   }
 
   createOptionButtons() {
+    this.optionButtons.forEach(btn => btn.destroy());
+    this.optionButtons = []; // clear old references
+  
     const { width, height } = this.sys.game.config;
     const optionStyle = {
       fontSize: '30px',
@@ -76,36 +102,53 @@ export default class GameplayScene extends Phaser.Scene {
       backgroundColor: '#00000033',
       padding: { left: 20, right: 20, top: 10, bottom: 10 },
       stroke: '#ffffff',
-      strokeThickness: 1
+      strokeThickness: 1,
+      wordWrap: { width: 300 }, 
+      align: 'center'
     };
-
+  
     const optionSpacingX = 350;
-    const optionSpacingY = 80;
+    const optionSpacingY = 120;
     const startX = width / 2 - optionSpacingX / 2;
     const startY = height * 0.40;
-
+  
     for (let i = 0; i < 4; i++) {
       const x = startX + (i % 2) * optionSpacingX;
       const y = startY + Math.floor(i / 2) * optionSpacingY;
-
+  
       const btn = this.add.text(x, y, '', optionStyle)
         .setOrigin(0.5)
         .setInteractive({ useHandCursor: true });
-
+  
       btn.on('pointerover', () => btn.setStyle({ fill: '#ffff99' }));
       btn.on('pointerout', () => btn.setStyle({ fill: '#ffffff' }));
       btn.on('pointerdown', () => this.handleUserAnswer(btn.text));
-
+  
       this.optionButtons.push(btn);
     }
   }
+  
 
   displayQuestion(question) {
+    if (!question || !Array.isArray(question.options)) {
+      console.warn("❗ Question or options missing:", question);
+      return;
+    }
+    console.log("Option buttons:", this.optionButtons);
+    console.log("Options in question:", question.options);
+
     this.questionText.setText(question.question);
     question.options.forEach((opt, i) => {
-      this.optionButtons[i].setText(opt).setStyle({ backgroundColor: '#00000033' }).setVisible(true);
+      if (this.optionButtons[i]) {
+        this.optionButtons[i]
+          .setText(opt)
+          .setStyle({ backgroundColor: '#00000033' })
+          .setVisible(true);
+      }
     });
+    
   }
+  
 
   handleUserAnswer(selectedOption) {
     const isCorrect = this.qm.checkAnswer(selectedOption);
@@ -139,6 +182,6 @@ export default class GameplayScene extends Phaser.Scene {
       gameState.updateProgress(gameState.subject, gameState.level);
     }
 
-    this.scene.start('MainMenuScene'); // or a results scene
+    this.scene.start('MainMenuScene');
   }
 }

@@ -1,6 +1,4 @@
 export default class QuestionManager {
-  
-
   constructor(subject = null, level = null, isBossLevel = false) {
     this.subject = subject;
     this.level = level;
@@ -9,14 +7,28 @@ export default class QuestionManager {
     this.questions = [];
     this.currentIndex = 0;
     this.score = 0;
-    
+
+    // ✅ Map for normalized subject filenames
+    this.subjectMap = {
+      English: 'english',
+      Maths: 'maths',
+      Physics: 'phy',
+      Chemistry: 'chem',
+      Biology: 'bio',
+      Geography: 'geo',
+      GK: 'gk',
+      IT: 'it'
+    };
   }
 
   async loadQuestions() {
     if (this.isBossLevel) {
       this.questions = await this.loadBossLevelQuestions();
     } else {
-      const path = `/questions/class_${this.level}/${this.subject}.json`;
+      const normalizedSubject = this.subjectMap[this.subject] || this.subject.toLowerCase();
+      const path = `/questions/class_${this.level}/${normalizedSubject}.json`;
+      console.log("📁 Loading question file:", path);
+
       const response = await fetch(path);
       if (!response.ok) throw new Error(`Failed to load ${path}`);
       this.questions = await response.json();
@@ -27,20 +39,21 @@ export default class QuestionManager {
 
   async loadBossLevelQuestions() {
     const subjects = ['maths', 'phy', 'chem', 'bio', 'gk', 'it', 'english', 'geo'];
+    const classNum = this.level;
     const bossQuestions = [];
-  
+
     for (const subject of subjects) {
-      const randomClass = Math.floor(Math.random() * 4) + 9; // 9, 10, 11, or 12
-      const path = `/questions/class_${randomClass}/${subject}.json`;
-  
+      const path = `/questions/class_${classNum}/${subject}.json`;
+      console.log("📦 Loading boss question from:", path);
+
       const response = await fetch(path);
       if (!response.ok) throw new Error(`Failed to load ${path}`);
-      
+
       const subjectQuestions = await response.json();
       const randomIndex = Math.floor(Math.random() * subjectQuestions.length);
-  
       bossQuestions.push(subjectQuestions[randomIndex]);
-    } 
+    }
+
     return bossQuestions;
   }
 
@@ -89,6 +102,7 @@ export default class QuestionManager {
     this.currentIndex = 0;
     this.score = 0;
     this.shuffleQuestions();
-  }
+  }  
 }
-console.log("qm.js loaded");
+
+console.log("✅ QuestionManager loaded");
