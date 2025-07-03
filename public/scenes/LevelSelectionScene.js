@@ -1,10 +1,12 @@
+
+
 export default class LevelSelectionScene extends Phaser.Scene {
   constructor() {
     super('LevelSelectionScene');
   }
 
   preload() {
-    this.load.image('background', 'assets/background.png');
+    this.load.image('background', '/assets/background.png');
   }
 
   init(data) {

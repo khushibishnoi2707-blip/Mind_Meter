@@ -3,6 +3,7 @@ import SubjectSelectionScene from './scenes/SubjectSelectionScene.js';
 import LevelSelectionScene from './scenes/LevelSelectionScene.js';
 import GameplayScene from './scenes/GameplayScene.js';
 
+
 const config = {
   type: Phaser.AUTO,
   width: 1920,

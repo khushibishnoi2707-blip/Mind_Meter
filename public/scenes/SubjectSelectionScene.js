@@ -1,10 +1,12 @@
+
+
 export default class SubjectSelectionScene extends Phaser.Scene {
   constructor() {
     super('SubjectSelectionScene');
   }
 
   preload() {
-    this.load.image('background', 'assets/background.png');
+    this.load.image('background', '/assets/background.png');
   }
 
   create() {
