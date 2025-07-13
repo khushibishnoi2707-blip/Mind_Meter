@@ -52,13 +52,14 @@ export default class GameplayScene extends Phaser.Scene {
     this.add.image(width / 2, height * 0.45, 'blackboard').setDisplaySize(1400, 700).setOrigin(0.5);
 
     // Title
-    this.add.text(width / 2, height * 0.12, 📘 ${subject} – Class ${level}, {
+    this.add.text(width / 2, height * 0.12, `📘 ${subject} – Class ${level}`, {
       fontSize: '44px',
       fill: '#ffffff',
       fontFamily: 'Special Elite',
       stroke: '#000000',
       strokeThickness: 5
     }).setOrigin(0.5);
+    
 
     // Back Button
     const back = this.add.text(60, height * 0.12, '← Back', {
@@ -169,7 +170,7 @@ export default class GameplayScene extends Phaser.Scene {
       repeat: 29,
       callback: () => {
         this.timeLeft--;
-        this.timerText.setText(⏳ ${this.timeLeft});
+        this.timerText.setText(`⏳ ${this.timeLeft}`);
         if (this.timeLeft === 0) {
           this.handleTimeUp();
         }
