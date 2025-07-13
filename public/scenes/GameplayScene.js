@@ -7,6 +7,9 @@ export default class GameplayScene extends Phaser.Scene {
     this.qm = null;
     this.optionButtons = [];
     this.questionText = null;
+    this.timerText = null;
+    this.timerEvent = null;
+    this.timeLeft = 30;
   }
 
   init(data) {
@@ -49,7 +52,7 @@ export default class GameplayScene extends Phaser.Scene {
     this.add.image(width / 2, height * 0.45, 'blackboard').setDisplaySize(1400, 700).setOrigin(0.5);
 
     // Title
-    this.add.text(width / 2, height * 0.12, `📘 ${subject} – Class ${level}`, {
+    this.add.text(width / 2, height * 0.12, 📘 ${subject} – Class ${level}, {
       fontSize: '44px',
       fill: '#ffffff',
       fontFamily: 'Special Elite',
@@ -81,19 +84,27 @@ export default class GameplayScene extends Phaser.Scene {
       wordWrap: { width: 1200 }
     }).setOrigin(0.5);
 
+    // Timer Text
+    this.timerText = this.add.text(width - 100, height * 0.22, '⏳ 30', {
+      fontSize: '32px',
+      fill: '#ffffff',
+      fontFamily: 'Special Elite',
+      stroke: '#000000',
+      strokeThickness: 4
+    }).setOrigin(1, 0.5);
+
     // Option Buttons
     this.createOptionButtons();
 
     this.time.delayedCall(50, () => {
       this.displayQuestion(this.currentQuestion);
     });
-
   }
 
   createOptionButtons() {
     this.optionButtons.forEach(btn => btn.destroy());
-    this.optionButtons = []; // clear old references
-  
+    this.optionButtons = [];
+
     const { width, height } = this.sys.game.config;
     const optionStyle = {
       fontSize: '30px',
@@ -103,39 +114,36 @@ export default class GameplayScene extends Phaser.Scene {
       padding: { left: 20, right: 20, top: 10, bottom: 10 },
       stroke: '#ffffff',
       strokeThickness: 1,
-      wordWrap: { width: 300 }, 
+      wordWrap: { width: 300 },
       align: 'center'
     };
-  
+
     const optionSpacingX = 350;
     const optionSpacingY = 120;
     const startX = width / 2 - optionSpacingX / 2;
     const startY = height * 0.40;
-  
+
     for (let i = 0; i < 4; i++) {
       const x = startX + (i % 2) * optionSpacingX;
       const y = startY + Math.floor(i / 2) * optionSpacingY;
-  
+
       const btn = this.add.text(x, y, '', optionStyle)
         .setOrigin(0.5)
         .setInteractive({ useHandCursor: true });
-  
+
       btn.on('pointerover', () => btn.setStyle({ fill: '#ffff99' }));
       btn.on('pointerout', () => btn.setStyle({ fill: '#ffffff' }));
       btn.on('pointerdown', () => this.handleUserAnswer(btn.text));
-  
+
       this.optionButtons.push(btn);
     }
   }
-  
 
   displayQuestion(question) {
     if (!question || !Array.isArray(question.options)) {
       console.warn("❗ Question or options missing:", question);
       return;
     }
-    console.log("Option buttons:", this.optionButtons);
-    console.log("Options in question:", question.options);
 
     this.questionText.setText(question.question);
     question.options.forEach((opt, i) => {
@@ -146,11 +154,45 @@ export default class GameplayScene extends Phaser.Scene {
           .setVisible(true);
       }
     });
-    
+
+    this.startQuestionTimer();
   }
-  
+
+  startQuestionTimer() {
+    if (this.timerEvent) this.timerEvent.remove(false);
+
+    this.timeLeft = 30;
+    this.timerText.setText('⏳ 30');
+
+    this.timerEvent = this.time.addEvent({
+      delay: 1000,
+      repeat: 29,
+      callback: () => {
+        this.timeLeft--;
+        this.timerText.setText(⏳ ${this.timeLeft});
+        if (this.timeLeft === 0) {
+          this.handleTimeUp();
+        }
+      }
+    });
+  }
+
+  handleTimeUp() {
+    this.showFeedback(false);
+
+    this.time.delayedCall(1000, () => {
+      if (this.qm.hasNextQuestion()) {
+        this.qm.nextQuestion();
+        this.displayQuestion(this.qm.getCurrentQuestion());
+      } else {
+        this.endLevel();
+      }
+    });
+  }
 
   handleUserAnswer(selectedOption) {
+    if (this.timerEvent) this.timerEvent.remove(false);
+
     const isCorrect = this.qm.checkAnswer(selectedOption);
     this.showFeedback(isCorrect);
 
