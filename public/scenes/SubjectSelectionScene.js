@@ -7,15 +7,39 @@ export default class SubjectSelectionScene extends Phaser.Scene {
 
   preload() {
     this.load.image('background', '/assets/background.png');
+    this.load.audio('gameMusic', 'assets/menu-theme.mp3');
+
   }
 
   create() {
     const { width, height } = this.sys.game.config;
+    if (this.registry.get('musicMuted') === undefined) {
+      this.registry.set('musicMuted', false);
+    }
+    if (this.registry.get('sfxMuted') === undefined) {
+      this.registry.set('sfxMuted', false);
+    }   
 
     // Background
     this.add.image(0, 0, 'background')
       .setOrigin(0)
       .setDisplaySize(width, height);
+
+    // Music toggle (🎵)
+    const muteButton = this.add.text(35, 35, this.sound.mute ? '🔇' : '🎵', {
+      fontSize: '32px',
+      fill: '#ffffff',
+      backgroundColor: '#00000088',
+      padding: { left: 10, right: 10, top: 10, bottom: 10 }
+    })
+    .setInteractive({ useHandCursor: true })
+    .setScrollFactor?.(0) // if using camera scroll
+    .setDepth(100); // stay on top
+    
+    muteButton.on('pointerdown', () => {
+      this.sound.mute = !this.sound.mute;
+      muteButton.setText(this.sound.mute ? '🔇' : '🎵');
+    });
 
     // Stylish Title: centered horizontally, ~25% from top
     this.add.text(width / 2, height * 0.22, '📚 Select a Subject', {

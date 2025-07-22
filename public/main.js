@@ -9,6 +9,10 @@ const config = {
   width: 1920,
   height: 1080,
   scene: [MainMenuScene, SubjectSelectionScene, LevelSelectionScene, GameplayScene],
+  audio: {
+    disableWebAudio: false
+  },
+  disableVisibilityChange: true,
   scale: {
     mode: Phaser.Scale.ENVELOP,
     autoCenter: Phaser.Scale.CENTER_BOTH

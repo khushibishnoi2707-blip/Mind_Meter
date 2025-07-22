@@ -1,3 +1,4 @@
+let bgMusic = null;
 export default class MainMenuScene extends Phaser.Scene {
   constructor() {
     super('MainMenuScene');
@@ -5,23 +6,38 @@ export default class MainMenuScene extends Phaser.Scene {
 
   preload() {
     this.load.image('background', 'assets/background.png');
-    this.load.audio('menuMusic', 'assets/audio/menu-theme.mp3'); // Add your own file
+    if (!this.sound.get('bgMusic')) {
+      this.load.audio('bgMusic', 'assets/menu-theme.mp3'); // your background track
+    }
   }
 
   create() {
     const { width, height } = this.sys.game.config;
 
-    // Background image
+    // Background
     this.add.image(0, 0, 'background').setOrigin(0).setDisplaySize(width, height);
+    this.add.rectangle(0, 0, width, height, 0x000000, 0.4).setOrigin(0); // gradient
+    if (this.registry.get('musicMuted') === undefined) {
+      this.registry.set('musicMuted', false);
+    }
+    if (this.registry.get('sfxMuted') === undefined) {
+      this.registry.set('sfxMuted', false);
+    }
+    
 
-    // Optional gradient overlay for cinematic feel
-    const gradient = this.add.rectangle(0, 0, width, height, 0x000000, 0.4).setOrigin(0);
+    // 🔊 Play music only once
+    if (!this.sound.get('bgMusic') || !this.sound.get('bgMusic').isPlaying) {
+      const bgMusic = this.sound.add('bgMusic', { loop: true, volume: 0.2 });
+      bgMusic.play();
+    }
+    if (!bgMusic) {
+      bgMusic = this.sound.add('bgMusic', { loop: true, volume: 0.2 });
+      if (!this.registry.get('musicMuted')) {
+        bgMusic.play();
+      }
+    }
 
-    // Play background music
-    const music = this.sound.add('menuMusic', { loop: true, volume: 0.5 });
-    music.play();
-
-    // Animated title
+    // Title
     const title = this.add.text(width / 2, height / 4, '🎓 LevelUp: Exam Hall Quest', {
       fontSize: '64px',
       fill: '#ffffff',
@@ -30,7 +46,6 @@ export default class MainMenuScene extends Phaser.Scene {
       strokeThickness: 6
     }).setOrigin(0.5);
 
-    // Title pulse animation
     this.tweens.add({
       targets: title,
       scale: { from: 1, to: 1.05 },
@@ -47,7 +62,7 @@ export default class MainMenuScene extends Phaser.Scene {
       fontFamily: 'Verdana'
     }).setOrigin(0.5);
 
-    // Start button
+    // ✅ Start button
     const startButton = this.add.text(width / 2, height / 2 + 100, '▶ Start Game', {
       fontSize: '48px',
       fill: '#00ffcc',
@@ -56,7 +71,6 @@ export default class MainMenuScene extends Phaser.Scene {
       padding: { left: 20, right: 20, top: 10, bottom: 10 }
     }).setOrigin(0.5).setInteractive({ useHandCursor: true });
 
-    // Flicker effect on button
     this.tweens.add({
       targets: startButton,
       alpha: { from: 1, to: 0.6 },
@@ -74,7 +88,6 @@ export default class MainMenuScene extends Phaser.Scene {
     });
 
     startButton.on('pointerdown', () => {
-      music.stop();
       this.scene.start('SubjectSelectionScene');
     });
 

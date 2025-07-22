@@ -19,11 +19,32 @@ export default class GameplayScene extends Phaser.Scene {
   preload() {
     this.load.image('background', '/assets/background.png');
     this.load.image('blackboard', '/assets/blackboard.png');
+    this.load.audio('correctSound', '/assets/correct.mp3');
+    this.load.audio('wrongSound', '/assets/wrong.mp3');
+
   }
 
   async create() {
     const { width, height } = this.sys.game.config;
     const { subject, level, isBoss } = gameState;
+    const isMusicMuted = this.registry.get('musicMuted');
+    const isSfxMuted = this.registry.get('sfxMuted');
+
+    const muteButton = this.add.text(35, 35, this.sound.mute ? '🔇' : '🎵', {
+      fontSize: '32px',
+      fill: '#ffffff',
+      backgroundColor: '#00000088',
+      padding: { left: 10, right: 10, top: 10, bottom: 10 }
+    })
+    .setInteractive({ useHandCursor: true })
+    .setScrollFactor?.(0) // if using camera scroll
+    .setDepth(100); // stay on top
+    
+    muteButton.on('pointerdown', () => {
+      this.sound.mute = !this.sound.mute;
+      muteButton.setText(this.sound.mute ? '🔇' : '🔊');
+    });
+
 
     this.qm = new QuestionManager(subject, level, isBoss);
     try {
@@ -161,25 +182,31 @@ export default class GameplayScene extends Phaser.Scene {
 
   startQuestionTimer() {
     if (this.timerEvent) this.timerEvent.remove(false);
-
+  
     this.timeLeft = 30;
     this.timerText.setText('⏳ 30');
-
+  
+    const startTime = this.time.now;
+  
     this.timerEvent = this.time.addEvent({
       delay: 1000,
-      repeat: 29,
+      loop: true,
       callback: () => {
-        this.timeLeft--;
+        const elapsed = Math.floor((this.time.now - startTime) / 1000);
+        this.timeLeft = 30 - elapsed;
         this.timerText.setText(`⏳ ${this.timeLeft}`);
-        if (this.timeLeft === 0) {
+  
+        if (this.timeLeft <= 0) {
+          this.timerEvent.remove(false);
           this.handleTimeUp();
         }
       }
     });
   }
+  
 
   handleTimeUp() {
-    this.showFeedback(false);
+    this.showFeedback(false, true);
 
     this.time.delayedCall(1000, () => {
       if (this.qm.hasNextQuestion()) {
@@ -196,6 +223,11 @@ export default class GameplayScene extends Phaser.Scene {
 
     const isCorrect = this.qm.checkAnswer(selectedOption);
     this.showFeedback(isCorrect);
+    if (isCorrect) {
+      this.sound.play('correctSound', {volume: 0.3});
+    } else {
+      this.sound.play('wrongSound', {volume: 0.3});
+    }
 
     this.time.delayedCall(1000, () => {
       if (this.qm.hasNextQuestion()) {
@@ -207,15 +239,42 @@ export default class GameplayScene extends Phaser.Scene {
     });
   }
 
-  showFeedback(isCorrect) {
-    const text = this.add.text(960, 850, isCorrect ? '✅ Correct!' : '❌ Wrong!', {
-      fontSize: '36px',
-      fill: isCorrect ? '#00ff00' : '#ff0000',
-      fontFamily: 'Special Elite'
+  showFeedback(isCorrect, timedOut = false) {
+    const message = isCorrect
+      ? '✅ Correct!'
+      : timedOut
+        ? '⏰ Time Over!'
+        : '❌ Wrong!';
+  
+    const { width, height } = this.sys.game.config;
+  
+    // create a background box behind the text
+    const bg = this.add.rectangle(width / 2, height * 0.8, 600, 120, 0x000000, 0.7)
+      .setOrigin(0.5)
+      .setStrokeStyle(4, isCorrect ? 0x00ff00 : 0xff0000);
+  
+    // add the feedback text
+    const text = this.add.text(width / 2, height * 0.8, message, {
+      fontSize: '52px',
+      fill: '#ffffff',
+      fontFamily: 'Special Elite',
+      align: 'center'
     }).setOrigin(0.5);
-
-    this.time.delayedCall(800, () => text.destroy());
+  
+    // play sound only if not correct and sfx not muted
+    const isSfxMuted = this.registry.get('sfxMuted');
+    if (!isCorrect && !isSfxMuted) {
+      this.sound.play('wrongSound', { volume: 0.3 });
+    }
+  
+    // destroy both after a delay
+    this.time.delayedCall(1000, () => {
+      text.destroy();
+      bg.destroy();
+    });
   }
+  
+  
 
   endLevel() {
     const score = this.qm.getScore();
