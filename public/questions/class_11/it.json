@@ -1,27 +1,27 @@
 [
   {
     "question": "Which data structure uses FIFO method?",
-    "options": ["Queue", "Stack", "Array", "Tree"],
+    "options": ["Array", "Queue", "Tree", "Stack"],
     "answer": "Queue"
   },
   {
     "question": "What does SQL stand for?",
-    "options": ["Structured Query Language", "Sequential Query Logic", "Server Query Language", "System Query Logic"],
+    "options": ["Structured Query Language", "System Query Logic", "Sequential Query Logic", "Server Query Language"],
     "answer": "Structured Query Language"
   },
   {
     "question": "Which of these is an example of cloud computing service?",
-    "options": ["Google Drive", "BIOS", "MS Word", "USB"],
+    "options": ["MS Word", "Google Drive", "USB", "BIOS"],
     "answer": "Google Drive"
   },
   {
     "question": "What is the function of the ARP protocol?",
-    "options": ["Resolve IP to MAC address", "Send emails", "Encrypt passwords", "Check syntax"],
+    "options": ["Check syntax", "Encrypt passwords", "Resolve IP to MAC address", "Send emails"],
     "answer": "Resolve IP to MAC address"
   },
   {
     "question": "Which logic gate gives output true only if both inputs are true?",
-    "options": ["AND", "OR", "XOR", "NOT"],
+    "options": ["NOT", "XOR", "AND", "OR"],
     "answer": "AND"
   }
 ]
