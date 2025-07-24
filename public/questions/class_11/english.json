@@ -1,27 +1,27 @@
 [
   {
     "question": "Which type of clause is 'when the rain started'?",
-    "options": ["Dependent clause", "Independent clause", "Main clause", "Simple clause"],
+    "options": ["Independent clause", "Main clause", "Dependent clause", "Simple clause"],
     "answer": "Dependent clause"
   },
   {
     "question": "What is the function of a modal verb?",
-    "options": ["Express possibility or necessity", "Name an action", "Describe a noun", "Join two clauses"],
+    "options": ["Express possibility or necessity", "Join two clauses", "Describe a noun", "Name an action"],
     "answer": "Express possibility or necessity"
   },
   {
     "question": "Which of the following is an example of euphemism?",
-    "options": ["Passed away", "Died", "Killed", "Slain"],
+    "options": ["Passed away", "Slain", "Killed", "Died"],
     "answer": "Passed away"
   },
   {
     "question": "What figure of speech is used in: 'She is as brave as a lion'?",
-    "options": ["Simile", "Metaphor", "Irony", "Alliteration"],
+    "options": ["Simile", "Irony", "Alliteration", "Metaphor"],
     "answer": "Simile"
   },
   {
     "question": "Which word is a synonym for 'vivid'?",
-    "options": ["Bright", "Boring", "Dull", "Weak"],
+    "options": ["Dull", "Weak", "Bright", "Boring"],
     "answer": "Bright"
   }
 ]
