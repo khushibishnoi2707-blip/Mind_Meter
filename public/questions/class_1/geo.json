@@ -1,27 +1,27 @@
 [
   {
     "question": "What shape is the Earth?",
-    "options": ["Round", "Square", "Triangle", "Flat"],
+    "options": ["Triangle", "Round", "Flat", "Square"],
     "answer": "Round"
   },
   {
     "question": "What covers most of the Earth?",
-    "options": ["Water", "Buildings", "Sand", "Ice"],
+    "options": ["Water", "Ice", "Sand", "Buildings"],
     "answer": "Water"
   },
   {
     "question": "Which direction does the sun rise from?",
-    "options": ["East", "West", "North", "South"],
+    "options": ["West", "North", "East", "South"],
     "answer": "East"
   },
   {
     "question": "What do we call large areas filled with trees?",
-    "options": ["Forest", "Desert", "City", "River"],
+    "options": ["Desert", "Forest", "River", "City"],
     "answer": "Forest"
   },
   {
     "question": "Where do fish live?",
-    "options": ["Water", "Sky", "Mountain", "Tree"],
+    "options": ["Mountain", "Tree", "Water", "Sky"],
     "answer": "Water"
   }
 ]
