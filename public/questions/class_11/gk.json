@@ -1,27 +1,27 @@
 [
   {
     "question": "Which Indian launched the 'Green Revolution'?",
-    "options": ["M.S. Swaminathan", "Vikram Sarabhai", "A.P.J. Abdul Kalam", "Verghese Kurien"],
+    "options": ["A.P.J. Abdul Kalam", "Vikram Sarabhai", "Verghese Kurien", "M.S. Swaminathan"],
     "answer": "M.S. Swaminathan"
   },
   {
     "question": "Which element has the highest melting point?",
-    "options": ["Tungsten", "Iron", "Carbon", "Platinum"],
+    "options": ["Iron", "Carbon", "Platinum", "Tungsten"],
     "answer": "Tungsten"
   },
   {
     "question": "Where is the headquarters of WHO?",
-    "options": ["Geneva", "New York", "Paris", "London"],
+    "options": ["London", "New York", "Geneva", "Paris"],
     "answer": "Geneva"
   },
   {
     "question": "Which treaty ended World War I?",
-    "options": ["Treaty of Versailles", "Treaty of Paris", "Geneva Convention", "Treaty of Rome"],
+    "options": ["Geneva Convention", "Treaty of Paris", "Treaty of Rome", "Treaty of Versailles"],
     "answer": "Treaty of Versailles"
   },
   {
     "question": "Which is the largest island in the world?",
-    "options": ["Greenland", "Australia", "New Guinea", "Madagascar"],
+    "options": ["Australia", "Madagascar", "Greenland", "New Guinea"],
     "answer": "Greenland"
   }
 ]
