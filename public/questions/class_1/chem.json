@@ -1,27 +1,27 @@
 [
   {
     "question": "Which of these is a solid?",
-    "options": ["Rock", "Milk", "Air", "Smoke"],
+    "options": ["Air", "Smoke", "Rock", "Milk"],
     "answer": "Rock"
   },
   {
     "question": "What do we drink that has no color?",
-    "options": ["Water", "Juice", "Oil", "Milk"],
+    "options": ["Milk", "Water", "Juice", "Oil"],
     "answer": "Water"
   },
   {
     "question": "Which of these is used to wash hands?",
-    "options": ["Soap", "Stone", "Leaf", "Cotton"],
+    "options": ["Leaf", "Cotton", "Soap", "Stone"],
     "answer": "Soap"
   },
   {
     "question": "Which of these is hot?",
-    "options": ["Fire", "Ice", "Refrigerator", "Fan"],
+    "options": ["Fire", "Fan", "Ice", "Refrigerator"],
     "answer": "Fire"
   },
   {
     "question": "Which of these changes shape easily?",
-    "options": ["Clay", "Stone", "Wood", "Iron"],
+    "options": ["Clay", "Stone", "Iron", "Wood"],
     "answer": "Clay"
   }
 ]
