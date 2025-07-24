@@ -1,27 +1,27 @@
 [
   {
     "question": "Which phylum includes animals with jointed legs?",
-    "options": ["Arthropoda", "Annelida", "Mollusca", "Porifera"],
+    "options": ["Porifera", "Mollusca", "Annelida", "Arthropoda"],
     "answer": "Arthropoda"
   },
   {
     "question": "Which cell organelle is responsible for protein synthesis?",
-    "options": ["Ribosome", "Golgi body", "Lysosome", "Vacuole"],
+    "options": ["Ribosome", "Golgi body", "Vacuole", "Lysosome"],
     "answer": "Ribosome"
   },
   {
     "question": "Which enzyme digests proteins in the stomach?",
-    "options": ["Pepsin", "Amylase", "Lipase", "Trypsin"],
+    "options": ["Trypsin", "Pepsin", "Lipase", "Amylase"],
     "answer": "Pepsin"
   },
   {
     "question": "What is the functional unit of kidney?",
-    "options": ["Nephron", "Neuron", "Glomerulus", "Alveoli"],
+    "options": ["Neuron", "Nephron", "Glomerulus", "Alveoli"],
     "answer": "Nephron"
   },
   {
     "question": "In plants, water moves through:",
-    "options": ["Xylem", "Phloem", "Chloroplast", "Stomata"],
+    "options": ["Xylem", "Stomata", "Chloroplast", "Phloem"],
     "answer": "Xylem"
   }
 ]
