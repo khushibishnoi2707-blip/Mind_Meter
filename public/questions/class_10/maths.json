@@ -1,27 +1,27 @@
 [
   {
     "question": "Find the roots of: x² - 7x + 12 = 0",
-    "options": ["x = 3, x = 4", "x = -3, x = -4", "x = 6, x = 1", "x = 2, x = 6"],
+    "options": ["x = -3, x = -4", "x = 3, x = 4", "x = 6, x = 1", "x = 2, x = 6"],
     "answer": "x = 3, x = 4"
   },
   {
     "question": "What is the distance formula between (x₁, y₁) and (x₂, y₂)?",
-    "options": ["√[(x₂ - x₁)² + (y₂ - y₁)²]", "(x₂ - x₁) + (y₂ - y₁)", "(x₁ + x₂)(y₁ + y₂)", "None of these"],
+    "options": ["√[(x₂ - x₁)² + (y₂ - y₁)²]", "(x₁ + x₂)(y₁ + y₂)", "None of these", "(x₂ - x₁) + (y₂ - y₁)"],
     "answer": "√[(x₂ - x₁)² + (y₂ - y₁)²]"
   },
   {
     "question": "Find the surface area of a sphere of radius 7 cm.",
-    "options": ["616 cm²", "308 cm²", "484 cm²", "154 cm²"],
+    "options": ["154 cm²", "616 cm²", "484 cm²", "308 cm²"],
     "answer": "616 cm²"
   },
   {
     "question": "What is sin²θ + cos²θ equal to?",
-    "options": ["1", "0", "sinθ", "cosθ"],
+    "options": ["cosθ", "1", "sinθ", "0"],
     "answer": "1"
   },
   {
     "question": "What is the sum of the first 10 natural numbers?",
-    "options": ["55", "50", "45", "60"],
+    "options": ["60", "55", "45", "50"],
     "answer": "55"
   }
 ]
