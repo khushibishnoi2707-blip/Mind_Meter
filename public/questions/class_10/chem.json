@@ -1,27 +1,27 @@
 [
   {
     "question": "What is the common name of calcium hydroxide?",
-    "options": ["Slaked lime", "Quick lime", "Bleaching powder", "Washing soda"],
+    "options": ["Quick lime", "Slaked lime", "Washing soda", "Bleaching powder"],
     "answer": "Slaked lime"
   },
   {
     "question": "Which of the following is a strong acid?",
-    "options": ["HCl", "CH3COOH", "H2CO3", "Citric acid"],
+    "options": ["HCl", "Citric acid", "CH3COOH", "H2CO3"],
     "answer": "HCl"
   },
   {
     "question": "In the reaction: Zn + H2SO4 → ZnSO4 + H2, what is released?",
-    "options": ["Hydrogen gas", "Oxygen gas", "Carbon dioxide", "Sulfur gas"],
+    "options": ["Carbon dioxide", "Hydrogen gas", "Sulfur gas", "Oxygen gas"],
     "answer": "Hydrogen gas"
   },
   {
     "question": "Which is an exothermic reaction?",
-    "options": ["Combustion", "Photosynthesis", "Boiling", "Melting"],
+    "options": ["Photosynthesis", "Combustion", "Boiling", "Melting"],
     "answer": "Combustion"
   },
   {
     "question": "The functional group of alcohol is:",
-    "options": ["–OH", "–COOH", "–CHO", "–CO"],
+    "options": ["–CHO", "–OH", "–CO", "–COOH"],
     "answer": "–OH"
   }
 ]
