@@ -1,27 +1,27 @@
 [
   {
     "question": "Displacement is a:",
-    "options": ["Vector quantity", "Scalar quantity", "Dimensionless quantity", "Constant"],
+    "options": ["Constant", "Dimensionless quantity", "Vector quantity", "Scalar quantity"],
     "answer": "Vector quantity"
   },
   {
     "question": "The area under velocity-time graph gives:",
-    "options": ["Displacement", "Acceleration", "Force", "Speed"],
+    "options": ["Force", "Displacement", "Speed", "Acceleration"],
     "answer": "Displacement"
   },
   {
     "question": "Dimensional formula of power is:",
-    "options": ["ML²T⁻³", "MLT⁻²", "ML²T⁻²", "MLT⁻¹"],
+    "options": ["MLT⁻¹", "MLT⁻²", "ML²T⁻³", "ML²T⁻²"],
     "answer": "ML²T⁻³"
   },
   {
     "question": "Which law governs planetary motion?",
-    "options": ["Kepler's laws", "Newton’s 2nd Law", "Bernoulli’s Principle", "Ohm’s Law"],
+    "options": ["Kepler's laws", "Ohm’s Law", "Bernoulli’s Principle", "Newton’s 2nd Law"],
     "answer": "Kepler's laws"
   },
   {
     "question": "Which motion is described by simple harmonic motion?",
-    "options": ["Pendulum", "Rotating wheel", "Uniform motion", "Projectile"],
+    "options": ["Uniform motion", "Rotating wheel", "Pendulum", "Projectile"],
     "answer": "Pendulum"
   }
 ]
