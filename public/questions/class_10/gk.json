@@ -1,27 +1,27 @@
 [
   {
     "question": "Which Indian was the first to win a Nobel Prize?",
-    "options": ["Rabindranath Tagore", "C.V. Raman", "Mother Teresa", "Kailash Satyarthi"],
+    "options": ["Mother Teresa", "Kailash Satyarthi", "Rabindranath Tagore", "C.V. Raman"],
     "answer": "Rabindranath Tagore"
   },
   {
     "question": "What is the chemical formula of water?",
-    "options": ["H2O", "O2", "CO2", "NaCl"],
+    "options": ["NaCl", "H2O", "CO2", "O2"],
     "answer": "H2O"
   },
   {
     "question": "Who painted the Mona Lisa?",
-    "options": ["Leonardo da Vinci", "Picasso", "Michelangelo", "Rembrandt"],
+    "options": ["Leonardo da Vinci", "Rembrandt", "Michelangelo", "Picasso"],
     "answer": "Leonardo da Vinci"
   },
   {
     "question": "Which country is known as the Land of Thousand Lakes?",
-    "options": ["Finland", "Sweden", "Norway", "Iceland"],
+    "options": ["Iceland", "Norway", "Finland", "Sweden"],
     "answer": "Finland"
   },
   {
     "question": "What does GDP stand for?",
-    "options": ["Gross Domestic Product", "Global Domestic Power", "Gross Domestic Profit", "General Duty Price"],
+    "options": ["Gross Domestic Product", "General Duty Price", "Gross Domestic Profit", "Global Domestic Power"],
     "answer": "Gross Domestic Product"
   }
 ]
