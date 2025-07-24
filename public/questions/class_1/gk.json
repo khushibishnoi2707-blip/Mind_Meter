@@ -1,27 +1,27 @@
 [
   {
     "question": "What color is the sky on a clear day?",
-    "options": ["Blue", "Green", "Red", "Yellow"],
+    "options": ["Blue", "Yellow", "Green", "Red"],
     "answer": "Blue"
   },
   {
     "question": "Which animal says 'meow'?",
-    "options": ["Cat", "Dog", "Cow", "Goat"],
+    "options": ["Goat", "Cat", "Cow", "Dog"],
     "answer": "Cat"
   },
   {
     "question": "Which fruit is yellow and long?",
-    "options": ["Banana", "Apple", "Orange", "Grapes"],
+    "options": ["Orange", "Apple", "Banana", "Grapes"],
     "answer": "Banana"
   },
   {
     "question": "What do we drink to stay healthy?",
-    "options": ["Water", "Oil", "Juice", "Milk"],
+    "options": ["Juice", "Water", "Milk", "Oil"],
     "answer": "Water"
   },
   {
     "question": "Which vehicle flies in the sky?",
-    "options": ["Aeroplane", "Car", "Bicycle", "Bus"],
+    "options": ["Bicycle", "Bus", "Aeroplane", "Car"],
     "answer": "Aeroplane"
   }
 ]
