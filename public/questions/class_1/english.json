@@ -1,27 +1,27 @@
 [
   {
     "question": "What is the opposite of 'big'?",
-    "options": ["Small", "Tall", "Short", "Long"],
+    "options": ["Short", "Small", "Tall", "Long"],
     "answer": "Small"
   },
   {
     "question": "What comes after the letter 'C'?",
-    "options": ["D", "B", "F", "E"],
+    "options": ["D", "B", "E", "F"],
     "answer": "D"
   },
   {
     "question": "Which word is a color?",
-    "options": ["Red", "Run", "Toy", "Bag"],
+    "options": ["Toy", "Bag", "Red", "Run"],
     "answer": "Red"
   },
   {
     "question": "Which animal says 'meow'?",
-    "options": ["Cat", "Dog", "Cow", "Lion"],
+    "options": ["Lion", "Dog", "Cow", "Cat"],
     "answer": "Cat"
   },
   {
     "question": "What do we wear on our feet?",
-    "options": ["Shoes", "Shirt", "Cap", "Watch"],
+    "options": ["Cap", "Shoes", "Watch", "Shirt"],
     "answer": "Shoes"
   }
 ]
