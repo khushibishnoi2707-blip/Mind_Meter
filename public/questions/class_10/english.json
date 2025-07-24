@@ -3,30 +3,50 @@
     "question": "Which sentence uses correct subject-verb agreement?",
     "options": [
       "Each of the boys is ready.",
-      "Each of the boys are ready.",
       "Each boys is ready.",
+      "Each of the boys are ready.",
       "Each boy are ready."
     ],
     "answer": "Each of the boys is ready."
   },
   {
     "question": "Which of the following is an oxymoron?",
-    "options": ["Deafening silence", "Tall tree", "Quickly ran", "Running fast"],
+    "options": [
+      "Running fast",
+      "Tall tree",
+      "Quickly ran",
+      "Deafening silence"
+    ],
     "answer": "Deafening silence"
   },
   {
     "question": "What does the idiom 'once in a blue moon' mean?",
-    "options": ["Very rarely", "Often", "Never", "Every week"],
+    "options": [
+      "Very rarely",
+      "Never",
+      "Every week",
+      "Often"
+    ],
     "answer": "Very rarely"
   },
   {
     "question": "What is the antonym of 'benevolent'?",
-    "options": ["Malevolent", "Kind", "Generous", "Noble"],
+    "options": [
+      "Kind",
+      "Malevolent",
+      "Noble",
+      "Generous"
+    ],
     "answer": "Malevolent"
   },
   {
     "question": "Which of these is a subordinating conjunction?",
-    "options": ["Although", "And", "But", "Or"],
+    "options": [
+      "Although",
+      "And",
+      "Or",
+      "But"
+    ],
     "answer": "Although"
   }
 ]
