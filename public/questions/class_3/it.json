@@ -1,7 +1,7 @@
 [
   {
     "question": "What is used to connect to the internet?",
-    "options": ["Modem", "Printer", "Scanner", "CPU"],
+    "options": ["Printer", "Modem", "Scanner", "CPU"],
     "answer": "Modem"
   },
   {
@@ -11,7 +11,7 @@
   },
   {
     "question": "What is an example of an output device?",
-    "options": ["Speaker", "Mouse", "Keyboard", "Scanner"],
+    "options": ["Mouse", "Speaker", "Keyboard", "Scanner"],
     "answer": "Speaker"
   },
   {
