@@ -1,27 +1,27 @@
 [
   {
     "question": "The direction of induced current is given by:",
-    "options": ["Lenz's Law", "Faraday's First Law", "Ampere’s Law", "Ohm’s Law"],
+    "options": ["Ampere’s Law", "Ohm’s Law", "Lenz's Law", "Faraday's First Law"],
     "answer": "Lenz's Law"
   },
   {
     "question": "The capacitance of a parallel plate capacitor is directly proportional to:",
-    "options": ["Area of plates", "Distance between plates", "Resistance", "Voltage"],
+    "options": ["Distance between plates", "Area of plates", "Voltage", "Resistance"],
     "answer": "Area of plates"
   },
   {
     "question": "Which law governs electromagnetic wave propagation?",
-    "options": ["Maxwell’s equations", "Newton’s laws", "Kirchhoff's laws", "Boyle’s Law"],
+    "options": ["Maxwell’s equations", "Kirchhoff's laws", "Boyle’s Law", "Newton’s laws"],
     "answer": "Maxwell’s equations"
   },
   {
     "question": "What is the nature of light according to quantum theory?",
-    "options": ["Particle and wave", "Only wave", "Only particle", "Neither"],
+    "options": ["Particle and wave", "Only particle", "Neither", "Only wave"],
     "answer": "Particle and wave"
   },
   {
     "question": "Which nuclear reaction occurs in the sun?",
-    "options": ["Fusion", "Fission", "Radioactive decay", "Chain reaction"],
+    "options": ["Fusion", "Radioactive decay", "Fission", "Chain reaction"],
     "answer": "Fusion"
   }
 ]
