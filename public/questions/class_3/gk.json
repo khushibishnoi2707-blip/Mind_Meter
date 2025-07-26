@@ -1,27 +1,27 @@
 [
   {
     "question": "Who is known as the Father of the Nation in India?",
-    "options": ["Mahatma Gandhi", "Nehru", "Tagore", "Dr. Ambedkar"],
+    "options": ["Dr. Ambedkar", "Mahatma Gandhi", "Tagore", "Nehru"],
     "answer": "Mahatma Gandhi"
   },
   {
     "question": "How many continents are there on Earth?",
-    "options": ["7", "5", "6", "8"],
+    "options": ["6", "7", "5", "8"],
     "answer": "7"
   },
   {
     "question": "What is the capital of India?",
-    "options": ["New Delhi", "Mumbai", "Kolkata", "Chennai"],
+    "options": ["Mumbai", "New Delhi", "Kolkata", "Chennai"],
     "answer": "New Delhi"
   },
   {
     "question": "What is the national bird of India?",
-    "options": ["Peacock", "Sparrow", "Crow", "Pigeon"],
+    "options": ["Pigeon", "Peacock", "Crow", "Sparrow"],
     "answer": "Peacock"
   },
   {
     "question": "What is the largest planet in our solar system?",
-    "options": ["Jupiter", "Earth", "Saturn", "Mars"],
+    "options": ["Mars", "Saturn", "Earth", "Jupiter"],
     "answer": "Jupiter"
   }
 ]
