@@ -1,27 +1,27 @@
 [
   {
     "question": "Which of these is a simple machine?",
-    "options": ["Pulley", "Battery", "Bulb", "Clock"],
+    "options": ["Battery", "Pulley", "Bulb", "Clock"],
     "answer": "Pulley"
   },
   {
     "question": "Which force pulls objects toward Earth?",
-    "options": ["Gravity", "Friction", "Magnetism", "Push"],
+    "options": ["Gravity", "Push", "Friction", "Magnetism"],
     "answer": "Gravity"
   },
   {
     "question": "What causes friction?",
-    "options": ["Rough surfaces", "Smooth air", "Light", "Water"],
+    "options": ["Water", "Light", "Rough surfaces", "Smooth air"],
     "answer": "Rough surfaces"
   },
   {
     "question": "What do you use to measure temperature?",
-    "options": ["Thermometer", "Compass", "Barometer", "Speedometer"],
+    "options": ["Thermometer", "Barometer", "Compass", "Speedometer"],
     "answer": "Thermometer"
   },
   {
     "question": "What is the natural source of sound and light?",
-    "options": ["Sun", "Fan", "Bulb", "Speaker"],
+    "options": ["Sun", "Speaker", "Fan", "Bulb"],
     "answer": "Sun"
   }
 ]
