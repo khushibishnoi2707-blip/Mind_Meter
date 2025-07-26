@@ -1,7 +1,7 @@
 [
   {
     "question": "Which of the following is an element?",
-    "options": ["Oxygen", "Water", "Salt", "Milk"],
+    "options": ["Salt", "Oxygen", "Water", "Milk"],
     "answer": "Oxygen"
   },
   {
@@ -11,17 +11,17 @@
   },
   {
     "question": "Which acid is found in lemon?",
-    "options": ["Citric acid", "Sulfuric acid", "Hydrochloric acid", "Acetic acid"],
+    "options": ["Sulfuric acid", "Citric acid", "Hydrochloric acid", "Acetic acid"],
     "answer": "Citric acid"
   },
   {
     "question": "Which non-metal is essential for life?",
-    "options": ["Oxygen", "Nitrogen", "Helium", "Chlorine"],
+    "options": ["Helium", "Chlorine", "Oxygen", "Nitrogen"],
     "answer": "Oxygen"
   },
   {
     "question": "Which gas is used in fire extinguishers?",
-    "options": ["Carbon dioxide", "Oxygen", "Hydrogen", "Nitrogen"],
+    "options": ["Hydrogen", "Carbon dioxide", "Nitrogen", "Oxygen"],
     "answer": "Carbon dioxide"
   }
 ]
