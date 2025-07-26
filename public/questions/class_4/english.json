@@ -1,32 +1,32 @@
 [
   {
     "question": "What is the collective noun in: 'A flock of birds flew by.'?",
-    "options": ["flock", "birds", "flew", "by"],
+    "options": ["birds", "flock", "flew", "by"],
     "answer": "flock"
   },
   {
     "question": "Choose the correct conjunction: 'I was tired ___ I finished my homework.'",
-    "options": ["but", "because", "so", "and"],
+    "options": ["but", "so", "because", "and"],
     "answer": "but"
   },
   {
     "question": "Identify the verb: 'The cat sleeps on the mat.'",
-    "options": ["sleeps", "cat", "mat", "on"],
+    "options": ["cat", "on", "mat", "sleeps"],
     "answer": "sleeps"
   },
   {
     "question": "Which sentence is in the future tense?",
     "options": [
-      "I went to school.",
-      "I am going to school.",
       "I will go to school.",
-      "I go to school."
+      "I go to school.",
+      "I am going to school.",
+      "I went to school."
     ],
     "answer": "I will go to school."
   },
   {
     "question": "Choose the correct synonym for 'happy':",
-    "options": ["Joyful", "Angry", "Sad", "Tired"],
+    "options": ["Angry", "Joyful", "Sad", "Tired"],
     "answer": "Joyful"
   }
 ]
