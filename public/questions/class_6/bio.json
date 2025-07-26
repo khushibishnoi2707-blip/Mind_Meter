@@ -1,27 +1,27 @@
 [
   {
     "question": "Which of these is a unicellular organism?",
-    "options": ["Amoeba", "Frog", "Mushroom", "Mosquito"],
+    "options": ["Mosquito", "Frog", "Amoeba", "Mushroom"],
     "answer": "Amoeba"
   },
   {
     "question": "The process of shedding leaves is called:",
-    "options": ["Abscission", "Photosynthesis", "Germination", "Transpiration"],
+    "options": ["Abscission", "Transpiration", "Photosynthesis", "Germination"],
     "answer": "Abscission"
   },
   {
     "question": "What connects muscles to bones?",
-    "options": ["Tendons", "Ligaments", "Nerves", "Cartilage"],
+    "options": ["Ligaments", "Tendons", "Cartilage", "Nerves"],
     "answer": "Tendons"
   },
   {
     "question": "Which part of the cell controls its activities?",
-    "options": ["Nucleus", "Cytoplasm", "Membrane", "Vacuole"],
+    "options": ["Cytoplasm", "Membrane", "Nucleus", "Vacuole"],
     "answer": "Nucleus"
   },
   {
     "question": "Which organ produces insulin?",
-    "options": ["Pancreas", "Liver", "Kidney", "Stomach"],
+    "options": ["Liver", "Kidney", "Pancreas", "Stomach"],
     "answer": "Pancreas"
   }
 ]
