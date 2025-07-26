@@ -1,27 +1,27 @@
 [
   {
     "question": "Which organ pumps blood in the body?",
-    "options": ["Heart", "Lungs", "Brain", "Liver"],
+    "options": ["Brain", "Heart", "Liver", "Lungs"],
     "answer": "Heart"
   },
   {
     "question": "Plants make their food using:",
-    "options": ["Sunlight", "Salt", "Soil", "Rain"],
+    "options": ["Salt", "Sunlight", "Soil", "Rain"],
     "answer": "Sunlight"
   },
   {
     "question": "Which of these animals lays eggs?",
-    "options": ["Hen", "Cat", "Cow", "Dog"],
+    "options": ["Dog", "Hen", "Cat", "Cow"],
     "answer": "Hen"
   },
   {
     "question": "How many legs does a spider have?",
-    "options": ["8", "6", "4", "10"],
+    "options": ["10", "6", "8", "4"],
     "answer": "8"
   },
   {
     "question": "What helps fish to breathe underwater?",
-    "options": ["Gills", "Lungs", "Skin", "Fins"],
+    "options": ["Fins", "Gills", "Lungs", "Skin"],
     "answer": "Gills"
   }
 ]
