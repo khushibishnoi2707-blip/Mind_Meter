@@ -1,27 +1,27 @@
 [
   {
     "question": "Which vitamin is produced in the skin when exposed to sunlight?",
-    "options": ["Vitamin D", "Vitamin A", "Vitamin C", "Vitamin B12"],
+    "options": ["Vitamin B12", "Vitamin A", "Vitamin D", "Vitamin C"],
     "answer": "Vitamin D"
   },
   {
     "question": "Which type of reproduction involves only one parent?",
-    "options": ["Asexual", "Sexual", "Viviparous", "Oviparous"],
+    "options": ["Sexual", "Viviparous", "Asexual", "Oviparous"],
     "answer": "Asexual"
   },
   {
     "question": "Malaria is caused by:",
-    "options": ["Plasmodium", "Virus", "Bacteria", "Fungus"],
+    "options": ["Virus", "Plasmodium", "Fungus", "Bacteria"],
     "answer": "Plasmodium"
   },
   {
     "question": "Which part of the eye controls the amount of light entering?",
-    "options": ["Iris", "Retina", "Cornea", "Lens"],
+    "options": ["Iris", "Lens", "Retina", "Cornea"],
     "answer": "Iris"
   },
   {
     "question": "Which process converts food into energy?",
-    "options": ["Cellular respiration", "Photosynthesis", "Digestion", "Filtration"],
+    "options": ["Cellular respiration", "Photosynthesis", "Filtration", "Digestion"],
     "answer": "Cellular respiration"
   }
 ]
