@@ -1,4 +1,5 @@
 let bgMusic = null;
+
 export default class MainMenuScene extends Phaser.Scene {
   constructor() {
     super('MainMenuScene');
@@ -7,7 +8,7 @@ export default class MainMenuScene extends Phaser.Scene {
   preload() {
     this.load.image('background', 'assets/background.png');
     if (!this.sound.get('bgMusic')) {
-      this.load.audio('bgMusic', 'assets/menu-theme.mp3'); // your background track
+      this.load.audio('bgMusic', 'assets/menu-theme.mp3');
     }
   }
 
@@ -16,20 +17,17 @@ export default class MainMenuScene extends Phaser.Scene {
 
     // Background
     this.add.image(0, 0, 'background').setOrigin(0).setDisplaySize(width, height);
-    this.add.rectangle(0, 0, width, height, 0x000000, 0.4).setOrigin(0); // gradient
+    this.add.rectangle(0, 0, width, height, 0x000000, 0.4).setOrigin(0);
+
+    // Music Registry defaults
     if (this.registry.get('musicMuted') === undefined) {
       this.registry.set('musicMuted', false);
     }
     if (this.registry.get('sfxMuted') === undefined) {
       this.registry.set('sfxMuted', false);
     }
-    
 
-    // 🔊 Play music only once
-    if (!this.sound.get('bgMusic') || !this.sound.get('bgMusic').isPlaying) {
-      const bgMusic = this.sound.add('bgMusic', { loop: true, volume: 0.2 });
-      bgMusic.play();
-    }
+    // Background Music
     if (!bgMusic) {
       bgMusic = this.sound.add('bgMusic', { loop: true, volume: 0.2 });
       if (!this.registry.get('musicMuted')) {
@@ -62,8 +60,8 @@ export default class MainMenuScene extends Phaser.Scene {
       fontFamily: 'Verdana'
     }).setOrigin(0.5);
 
-    // ✅ Start button
-    const startButton = this.add.text(width / 2, height / 2 + 100, '▶ Start Game', {
+    // ✅ Single Start Button → OptionSelectionScene
+    const startButton = this.add.text(width / 2, height / 2 + 120, '▶ Start', {
       fontSize: '48px',
       fill: '#00ffcc',
       fontFamily: 'Verdana',
@@ -88,10 +86,10 @@ export default class MainMenuScene extends Phaser.Scene {
     });
 
     startButton.on('pointerdown', () => {
-      this.scene.start('SubjectSelectionScene');
+      this.scene.start('OptionSelectionScene');
     });
 
-    // Credits
+    // Footer
     this.add.text(width - 20, height - 20, 'by TeamAttack', {
       fontSize: '18px',
       fill: '#ffffff',
