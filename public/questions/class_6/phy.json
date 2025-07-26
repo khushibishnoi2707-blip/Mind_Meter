@@ -1,27 +1,27 @@
 [
   {
     "question": "Which of the following is not a type of force?",
-    "options": ["Radiation", "Friction", "Gravitational", "Magnetic"],
+    "options": ["Radiation", "Magnetic", "Friction", "Gravitational"],
     "answer": "Radiation"
   },
   {
     "question": "Which type of energy is stored in a stretched rubber band?",
-    "options": ["Potential energy", "Thermal energy", "Kinetic energy", "Solar energy"],
+    "options": ["Kinetic energy", "Potential energy", "Solar energy", "Thermal energy"],
     "answer": "Potential energy"
   },
   {
     "question": "What is used to complete or break an electric circuit?",
-    "options": ["Switch", "Wire", "Bulb", "Battery"],
+    "options": ["Switch", "Bulb", "Battery", "Wire"],
     "answer": "Switch"
   },
   {
     "question": "What is the unit of force?",
-    "options": ["Newton", "Joule", "Watt", "Pascal"],
+    "options": ["Newton", "Pascal", "Watt", "Joule"],
     "answer": "Newton"
   },
   {
     "question": "Which type of lens is used in a magnifying glass?",
-    "options": ["Convex", "Concave", "Plane", "Cylindrical"],
+    "options": ["Cylindrical", "Concave", "Convex", "Plane"],
     "answer": "Convex"
   }
 ]
