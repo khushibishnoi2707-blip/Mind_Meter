@@ -1,27 +1,27 @@
 [
   {
     "question": "Which of these is NOT a part of the Earth's lithosphere?",
-    "options": ["Oceans", "Mountains", "Valleys", "Rocks"],
+    "options": ["Mountains", "Oceans", "Valleys", "Rocks"],
     "answer": "Oceans"
   },
   {
     "question": "Which process causes rocks to break down into soil?",
-    "options": ["Weathering", "Volcanism", "Evaporation", "Condensation"],
+    "options": ["Condensation", "Weathering", "Volcanism", "Evaporation"],
     "answer": "Weathering"
   },
   {
     "question": "Which region is known as the 'Bread Basket' of the world?",
-    "options": ["Prairies", "Sahara", "Amazon", "Siberia"],
+    "options": ["Amazon", "Prairies", "Siberia", "Sahara"],
     "answer": "Prairies"
   },
   {
     "question": "Which type of map shows boundaries of countries and states?",
-    "options": ["Political map", "Physical map", "Topographic map", "Thematic map"],
+    "options": ["Topographic map", "Political map", "Physical map", "Thematic map"],
     "answer": "Political map"
   },
   {
     "question": "Which form of irrigation is most suitable in desert areas?",
-    "options": ["Drip irrigation", "Sprinkler", "Furrow", "Flooding"],
+    "options": ["Flooding", "Furrow", "Drip irrigation", "Sprinkler"],
     "answer": "Drip irrigation"
   }
 ]
