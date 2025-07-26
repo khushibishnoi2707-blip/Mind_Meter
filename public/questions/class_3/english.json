@@ -1,27 +1,27 @@
 [
   {
     "question": "Which of these is an adjective?",
-    "options": ["Happy", "Running", "Tree", "Eat"],
+    "options": ["Eat", "Happy", "Tree", "Running"],
     "answer": "Happy"
   },
   {
     "question": "What is the past tense of 'go'?",
-    "options": ["Went", "Goed", "Go", "Gone"],
+    "options": ["Goed", "Gone", "Went", "Go"],
     "answer": "Went"
   },
   {
     "question": "Choose the correct pronoun: '___ is reading a book.'",
-    "options": ["She", "Book", "Her", "They"],
+    "options": ["Her", "She", "Book", "They"],
     "answer": "She"
   },
   {
     "question": "Which punctuation ends a question?",
-    "options": ["?", ".", ",", "!"],
+    "options": [".", "?", ",", "!"],
     "answer": "?"
   },
   {
     "question": "Which word rhymes with 'cake'?",
-    "options": ["Lake", "Cup", "Milk", "Cat"],
+    "options": ["Cup", "Lake", "Milk", "Cat"],
     "answer": "Lake"
   }
 ]
