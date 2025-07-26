@@ -1,27 +1,27 @@
 [
   {
     "question": "Which of these is NOT an input device?",
-    "options": ["Monitor", "Mouse", "Keyboard", "Scanner"],
+    "options": ["Keyboard", "Monitor", "Mouse", "Scanner"],
     "answer": "Monitor"
   },
   {
     "question": "What is the full form of USB?",
-    "options": ["Universal Serial Bus", "Universal Software Backup", "Ultra Speed Band", "Unique System Backup"],
+    "options": ["Universal Serial Bus", "Unique System Backup", "Ultra Speed Band", "Universal Software Backup"],
     "answer": "Universal Serial Bus"
   },
   {
     "question": "Which file extension is used for images?",
-    "options": [".jpg", ".docx", ".mp3", ".exe"],
+    "options": [".docx", ".mp3", ".exe", ".jpg"],
     "answer": ".jpg"
   },
   {
     "question": "Which program is used to create slideshows?",
-    "options": ["PowerPoint", "Paint", "Excel", "WordPad"],
+    "options": ["Excel", "PowerPoint", "WordPad", "Paint"],
     "answer": "PowerPoint"
   },
   {
     "question": "Which device is used to digitize printed documents?",
-    "options": ["Scanner", "Printer", "Monitor", "Speaker"],
+    "options": ["Monitor", "Scanner", "Printer", "Speaker"],
     "answer": "Scanner"
   }
 ]
