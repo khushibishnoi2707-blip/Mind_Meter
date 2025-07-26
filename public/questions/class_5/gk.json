@@ -1,27 +1,27 @@
 [
   {
     "question": "Which planet is known as the Red Planet?",
-    "options": ["Mars", "Venus", "Mercury", "Saturn"],
+    "options": ["Venus", "Mars", "Saturn", "Mercury"],
     "answer": "Mars"
   },
   {
     "question": "What is the capital of the United States?",
-    "options": ["Washington, D.C.", "New York", "Los Angeles", "Chicago"],
+    "options": ["Chicago", "Washington, D.C.", "New York", "Los Angeles"],
     "answer": "Washington, D.C."
   },
   {
     "question": "Who discovered gravity?",
-    "options": ["Isaac Newton", "Albert Einstein", "Galileo", "Faraday"],
+    "options": ["Albert Einstein", "Isaac Newton", "Faraday", "Galileo"],
     "answer": "Isaac Newton"
   },
   {
     "question": "Which country has the largest population?",
-    "options": ["India", "China", "USA", "Russia"],
+    "options": ["India", "China", "Russia", "USA"],
     "answer": "China"
   },
   {
     "question": "What is the currency of Japan?",
-    "options": ["Yen", "Dollar", "Won", "Rupee"],
+    "options": ["Dollar", "Yen", "Won", "Rupee"],
     "answer": "Yen"
   }
 ]
