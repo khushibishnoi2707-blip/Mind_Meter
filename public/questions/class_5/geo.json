@@ -1,27 +1,27 @@
 [
   {
     "question": "Which ocean is the largest?",
-    "options": ["Pacific", "Atlantic", "Indian", "Arctic"],
+    "options": ["Atlantic", "Pacific", "Indian", "Arctic"],
     "answer": "Pacific"
   },
   {
     "question": "What is the name of the imaginary line that divides the Earth into the Northern and Southern Hemispheres?",
-    "options": ["Equator", "Tropic of Cancer", "Prime Meridian", "Latitude"],
+    "options": ["Equator", "Prime Meridian", "Latitude", "Tropic of Cancer"],
     "answer": "Equator"
   },
   {
     "question": "Which country has the largest population?",
-    "options": ["India", "China", "USA", "Indonesia"],
+    "options": ["India", "Indonesia", "China", "USA"],
     "answer": "China"
   },
   {
     "question": "What do we call rain that falls due to mountains forcing air to rise?",
-    "options": ["Orographic rain", "Cyclonic rain", "Convectional rain", "Acid rain"],
+    "options": ["Cyclonic rain", "Convectional rain", "Orographic rain", "Acid rain"],
     "answer": "Orographic rain"
   },
   {
     "question": "Which instrument is used to measure earthquakes?",
-    "options": ["Seismograph", "Barometer", "Thermometer", "Hygrometer"],
+    "options": ["Thermometer", "Hygrometer", "Seismograph", "Barometer"],
     "answer": "Seismograph"
   }
 ]
