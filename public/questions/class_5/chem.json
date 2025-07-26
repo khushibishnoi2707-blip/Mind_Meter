@@ -1,27 +1,27 @@
 [
   {
     "question": "Which of these is a mixture?",
-    "options": ["Air", "Salt", "Iron", "Water"],
+    "options": ["Water", "Salt", "Iron", "Air"],
     "answer": "Air"
   },
   {
     "question": "What does evaporation change water into?",
-    "options": ["Gas", "Solid", "Ice", "Metal"],
+    "options": ["Gas", "Ice", "Solid", "Metal"],
     "answer": "Gas"
   },
   {
     "question": "Which of these is a physical change?",
-    "options": ["Melting ice", "Burning wood", "Rusting iron", "Cooking food"],
+    "options": ["Burning wood", "Rusting iron", "Cooking food", "Melting ice"],
     "answer": "Melting ice"
   },
   {
     "question": "Which is the hardest natural substance?",
-    "options": ["Diamond", "Gold", "Iron", "Glass"],
+    "options": ["Gold", "Diamond", "Glass", "Iron"],
     "answer": "Diamond"
   },
   {
     "question": "What do we call substances that burn easily?",
-    "options": ["Combustible", "Soluble", "Edible", "Flexible"],
+    "options": ["Interchangeable", "Combustible", "Flexible", "Soluble"],
     "answer": "Combustible"
   }
 ]
