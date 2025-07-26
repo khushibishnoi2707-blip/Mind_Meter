@@ -1,27 +1,27 @@
 [
   {
     "question": "Simplify: (8 + 4) × 2",
-    "options": ["24", "20", "16", "18"],
+    "options": ["24", "18", "16", "20"],
     "answer": "24"
   },
   {
     "question": "What is the value of 3³?",
-    "options": ["27", "9", "18", "21"],
+    "options": ["18", "21", "27", "9"],
     "answer": "27"
   },
   {
     "question": "How many degrees are there in a right angle?",
-    "options": ["90", "60", "120", "45"],
+    "options": ["120", "90", "45", "60"],
     "answer": "90"
   },
   {
     "question": "Find the HCF of 18 and 24.",
-    "options": ["6", "12", "3", "4"],
+    "options": ["4", "6", "3", "12"],
     "answer": "6"
   },
   {
     "question": "Convert 0.75 into a fraction.",
-    "options": ["3/4", "1/2", "2/3", "5/8"],
+    "options": ["3/4", "2/3", "1/2", "5/8"],
     "answer": "3/4"
   }
 ]
