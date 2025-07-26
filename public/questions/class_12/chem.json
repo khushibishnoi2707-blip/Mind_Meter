@@ -1,27 +1,27 @@
 [
   {
     "question": "Which of these is a lanthanoid element?",
-    "options": ["Cerium", "Calcium", "Chromium", "Cobalt"],
+    "options": ["Calcium", "Cobalt", "Cerium", "Chromium"],
     "answer": "Cerium"
   },
   {
     "question": "What is the order of a zero order reaction?",
-    "options": ["Zero", "One", "Two", "Infinite"],
+    "options": ["Infinite", "One", "Two", "Zero"],
     "answer": "Zero"
   },
   {
     "question": "Which compound is used in breath analyzers?",
-    "options": ["Potassium dichromate", "Sodium carbonate", "Baking soda", "Calcium hydroxide"],
+    "options": ["Sodium carbonate", "Baking soda", "Potassium dichromate", "Calcium hydroxide"],
     "answer": "Potassium dichromate"
   },
   {
     "question": "Which biomolecule contains nitrogen?",
-    "options": ["Protein", "Fat", "Carbohydrate", "Lipid"],
+    "options": ["Protein", "Lipid", "Carbohydrate", "Fat"],
     "answer": "Protein"
   },
   {
     "question": "The coordination number of central atom in [Cr(NH3)6]3+ is:",
-    "options": ["6", "3", "4", "2"],
+    "options": ["4", "6", "2", "3"],
     "answer": "6"
   }
 ]
