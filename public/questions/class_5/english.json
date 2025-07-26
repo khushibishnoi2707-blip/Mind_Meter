@@ -1,27 +1,27 @@
 [
   {
     "question": "Which of the following is a preposition?",
-    "options": ["under", "run", "table", "quick"],
+    "options": ["quick", "run", "table", "under"],
     "answer": "under"
   },
   {
     "question": "Identify the type of sentence: 'What a beautiful flower!'",
-    "options": ["Exclamatory", "Declarative", "Interrogative", "Imperative"],
+    "options": ["Interrogative", "Exclamatory", "Declarative", "Imperative"],
     "answer": "Exclamatory"
   },
   {
     "question": "What is the antonym of 'strong'?",
-    "options": ["Weak", "Tough", "Hard", "Powerful"],
+    "options": ["Powerful", "Tough", "Weak", "Hard"],
     "answer": "Weak"
   },
   {
     "question": "What is the prefix in the word 'unhappy'?",
-    "options": ["un", "hap", "py", "none"],
+    "options": ["py", "hap", "none", "un"],
     "answer": "un"
   },
   {
     "question": "Which word is an abstract noun?",
-    "options": ["Honesty", "Pencil", "Dog", "Chair"],
+    "options": ["Chair", "Honesty", "Dog", "Pencil"],
     "answer": "Honesty"
   }
 ]
