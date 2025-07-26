@@ -1,17 +1,17 @@
 [
   {
     "question": "Which structure in plant cells stores food and waste?",
-    "options": ["Vacuole", "Nucleus", "Chloroplast", "Mitochondria"],
+    "options": ["Chloroplast", "Vacuole", "Mitochondria", "Nucleus"],
     "answer": "Vacuole"
   },
   {
     "question": "Which of these is a connective tissue?",
-    "options": ["Blood", "Nerve", "Muscle", "Skin"],
+    "options": ["Muscle", "Nerve", "Blood", "Skin"],
     "answer": "Blood"
   },
   {
     "question": "Nervous tissue is made up of:",
-    "options": ["Neurons", "RBCs", "Muscle fibers", "Osteocytes"],
+    "options": ["Osteocytes", "Neurons", "Muscle fibers", "RBCs"],
     "answer": "Neurons"
   },
   {
@@ -21,7 +21,7 @@
   },
   {
     "question": "What is the unit of heredity?",
-    "options": ["Gene", "Chromosome", "Cell", "Protein"],
+    "options": ["Chromosome", "Cell", "Protein", "Gene"],
     "answer": "Gene"
   }
 ]
