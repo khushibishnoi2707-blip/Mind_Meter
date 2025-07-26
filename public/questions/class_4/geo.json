@@ -1,27 +1,27 @@
 [
   {
     "question": "Which is the longest river in the world?",
-    "options": ["Nile", "Amazon", "Yangtze", "Ganges"],
+    "options": ["Yangtze", "Nile", "Amazon", "Ganges"],
     "answer": "Nile"
   },
   {
     "question": "What is the name of the layer of gases around the Earth?",
-    "options": ["Atmosphere", "Stratosphere", "Ozone", "Troposphere"],
+    "options": ["Atmosphere", "Troposphere", "Ozone", "Stratosphere"],
     "answer": "Atmosphere"
   },
   {
     "question": "Which direction is shown at the top of most maps?",
-    "options": ["North", "South", "East", "West"],
+    "options": ["East", "North", "South", "West"],
     "answer": "North"
   },
   {
     "question": "What kind of climate does a desert usually have?",
-    "options": ["Hot and dry", "Cold and snowy", "Rainy and wet", "Cool and windy"],
+    "options": ["Rainy and wet", "Hot and dry", "Cold and snowy", "Cool and windy"],
     "answer": "Hot and dry"
   },
   {
     "question": "Which landform has a flat top and steep sides?",
-    "options": ["Plateau", "Hill", "Mountain", "Valley"],
+    "options": ["Mountain", "Valley", "Plateau", "Hill"],
     "answer": "Plateau"
   }
 ]
