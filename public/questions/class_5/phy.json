@@ -1,27 +1,27 @@
 [
   {
     "question": "Which form of energy allows us to see?",
-    "options": ["Light energy", "Sound energy", "Heat energy", "Mechanical energy"],
+    "options": ["Heat energy", "Light energy", "Mechanical energy", "Sound energy"],
     "answer": "Light energy"
   },
   {
     "question": "What type of energy does a moving object have?",
-    "options": ["Kinetic energy", "Potential energy", "Thermal energy", "Nuclear energy"],
+    "options": ["Nuclear energy", "Potential energy", "Kinetic energy", "Thermal energy"],
     "answer": "Kinetic energy"
   },
   {
     "question": "What do we call the bending of light?",
-    "options": ["Refraction", "Reflection", "Absorption", "Diffusion"],
+    "options": ["Diffusion", "Refraction", "Absorption", "Reflection"],
     "answer": "Refraction"
   },
   {
     "question": "What helps reduce friction?",
-    "options": ["Oil", "Sandpaper", "Rough surface", "Rubber"],
+    "options": ["Sandpaper", "Oil", "Rough surface", "Rubber"],
     "answer": "Oil"
   },
   {
     "question": "Which object reflects light?",
-    "options": ["Mirror", "Wood", "Paper", "Stone"],
+    "options": ["Stone", "Wood", "Paper", "Mirror"],
     "answer": "Mirror"
   }
 ]
