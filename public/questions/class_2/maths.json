@@ -1,27 +1,27 @@
 [
   {
     "question": "What is 4 + 5?",
-    "options": ["9", "8", "7", "10"],
+    "options": ["9", "7", "8", "10"],
     "answer": "9"
   },
   {
     "question": "What is 10 - 3?",
-    "options": ["7", "8", "6", "9"],
+    "options": ["8", "9", "7", "6"],
     "answer": "7"
   },
   {
     "question": "What is double of 6?",
-    "options": ["12", "10", "14", "11"],
+    "options": ["14", "10", "12", "11"],
     "answer": "12"
   },
   {
     "question": "What is 15 ÷ 3?",
-    "options": ["5", "6", "4", "3"],
+    "options": ["6", "3", "5", "4"],
     "answer": "5"
   },
   {
     "question": "What is 2 × 5?",
-    "options": ["10", "12", "8", "7"],
+    "options": ["7", "10", "8", "12"],
     "answer": "10"
   }
 ]
