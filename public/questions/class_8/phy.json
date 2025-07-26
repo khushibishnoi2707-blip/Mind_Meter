@@ -1,27 +1,27 @@
 [
   {
     "question": "What is the SI unit of work?",
-    "options": ["Joule", "Newton", "Watt", "Volt"],
+    "options": ["Watt", "Joule", "Newton", "Volt"],
     "answer": "Joule"
   },
   {
     "question": "Who discovered electromagnetic induction?",
-    "options": ["Michael Faraday", "Newton", "Einstein", "Ohm"],
+    "options": ["Einstein", "Michael Faraday", "Newton", "Ohm"],
     "answer": "Michael Faraday"
   },
   {
     "question": "Which type of energy is produced in a hydroelectric power plant?",
-    "options": ["Electrical energy", "Nuclear energy", "Solar energy", "Chemical energy"],
+    "options": ["Nuclear energy", "Electrical energy", "Chemical energy", "Solar energy"],
     "answer": "Electrical energy"
   },
   {
     "question": "Which law states that energy cannot be created or destroyed?",
-    "options": ["Law of Conservation of Energy", "Ohm's Law", "Hooke's Law", "Newton’s 3rd Law"],
+    "options": ["Hooke's Law", "Law of Conservation of Energy", "Newton’s 3rd Law", "Ohm's Law"],
     "answer": "Law of Conservation of Energy"
   },
   {
     "question": "Which electromagnetic wave has the shortest wavelength?",
-    "options": ["Gamma rays", "X-rays", "Microwaves", "Radio waves"],
+    "options": ["Gamma rays", "Microwaves", "Radio waves", "X-rays"],
     "answer": "Gamma rays"
   }
 ]
