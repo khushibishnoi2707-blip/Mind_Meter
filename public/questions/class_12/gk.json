@@ -1,27 +1,27 @@
 [
   {
     "question": "What is the capital of the International Court of Justice?",
-    "options": ["The Hague", "Geneva", "New York", "Brussels"],
+    "options": ["Brussels", "The Hague", "New York", "Geneva"],
     "answer": "The Hague"
   },
   {
     "question": "Who was the first human in space?",
-    "options": ["Yuri Gagarin", "Neil Armstrong", "Buzz Aldrin", "Valentina Tereshkova"],
+    "options": ["Buzz Aldrin", "Neil Armstrong", "Valentina Tereshkova", "Yuri Gagarin"],
     "answer": "Yuri Gagarin"
   },
   {
     "question": "Which country hosted the first modern Olympics?",
-    "options": ["Greece", "France", "USA", "Germany"],
+    "options": ["Greece", "Germany", "France", "USA"],
     "answer": "Greece"
   },
   {
     "question": "What is the largest organ in the human body?",
-    "options": ["Skin", "Liver", "Lungs", "Heart"],
+    "options": ["Heart", "Skin", "Lungs", "Liver"],
     "answer": "Skin"
   },
   {
     "question": "Which Indian state has the longest coastline?",
-    "options": ["Gujarat", "Tamil Nadu", "Maharashtra", "Andhra Pradesh"],
+    "options": ["Tamil Nadu", "Andhra Pradesh", "Maharashtra", "Gujarat"],
     "answer": "Gujarat"
   }
 ]
