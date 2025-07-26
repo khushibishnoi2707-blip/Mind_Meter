@@ -1,12 +1,12 @@
 [
   {
     "question": "Which of the following is a state of matter?",
-    "options": ["Solid", "Sound", "Color", "Shape"],
+    "options": ["Sound", "Solid", "Shape", "Color"],
     "answer": "Solid"
   },
   {
     "question": "Water turns into ice when it is:",
-    "options": ["Cooled", "Heated", "Mixed", "Shaken"],
+    "options": ["Shaken", "Cooled", "Heated", "Mixed"],
     "answer": "Cooled"
   },
   {
@@ -16,12 +16,12 @@
   },
   {
     "question": "Which of these is soluble in water?",
-    "options": ["Salt", "Plastic", "Sand", "Wood"],
+    "options": ["Salt", "Plastic", "Wood", "Sand"],
     "answer": "Salt"
   },
   {
     "question": "Rusting happens due to presence of:",
-    "options": ["Air and water", "Oil", "Sunlight", "Dust"],
+    "options": ["Oil", "Air and water", "Dust", "Sunlight"],
     "answer": "Air and water"
   }
 ]
