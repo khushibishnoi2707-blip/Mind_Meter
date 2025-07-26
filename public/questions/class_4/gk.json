@@ -1,27 +1,27 @@
 [
   {
     "question": "Which country is called the Land of the Rising Sun?",
-    "options": ["Japan", "China", "India", "Korea"],
+    "options": ["China", "Korea", "Japan", "India"],
     "answer": "Japan"
   },
   {
     "question": "Which gas do plants use for photosynthesis?",
-    "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"],
+    "options": ["Oxygen", "Carbon dioxide", "Hydrogen", "Nitrogen"],
     "answer": "Carbon dioxide"
   },
   {
     "question": "Which is the longest river in the world?",
-    "options": ["Nile", "Amazon", "Ganga", "Yangtze"],
+    "options": ["Yangtze", "Nile", "Amazon", "Ganga"],
     "answer": "Nile"
   },
   {
     "question": "Who wrote the Indian National Anthem?",
-    "options": ["Rabindranath Tagore", "Sarojini Naidu", "Subhash Chandra Bose", "Jawaharlal Nehru"],
+    "options": ["Rabindranath Tagore", "Jawaharlal Nehru", "Sarojini Naidu", "Subhash Chandra Bose"],
     "answer": "Rabindranath Tagore"
   },
   {
     "question": "Which is the smallest continent?",
-    "options": ["Australia", "Europe", "Antarctica", "Asia"],
+    "options": ["Australia", "Europe", "Asia", "Antarctica"],
     "answer": "Australia"
   }
 ]
