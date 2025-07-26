@@ -1,31 +1,31 @@
 [
   {
     "question": "Which word is a homophone of 'pair'?",
-    "options": ["Pear", "Pare", "Peer", "Pore"],
+    "options": ["Pear", "Pore", "Pare", "Peer"],
     "answer": "Pear"
   },
   {
     "question": "Choose the correct form: 'He ___ the match yesterday.'",
-    "options": ["won", "wins", "win", "winning"],
+    "options": ["won", "winning", "win", "wins"],
     "answer": "won"
   },
   {
     "question": "Which part of speech is 'quickly'?",
-    "options": ["Adverb", "Adjective", "Verb", "Noun"],
+    "options": ["Verb", "Adjective", "Noun", "Adverb"],
     "answer": "Adverb"
   },
   {
     "question": "Which is an example of a proper noun?",
-    "options": ["India", "country", "river", "city"],
+    "options": ["river", "India", "city", "country"],
     "answer": "India"
   },
   {
     "question": "Choose the correct sentence:",
     "options": [
-      "The child cried loudly.",
       "The cried child loudly.",
-      "Loudly the child cried.",
-      "Child the cried loudly."
+      "The child cried loudly.",
+      "Child the cried loudly.",
+      "Loudly the child cried."
     ],
     "answer": "The child cried loudly."
   }
