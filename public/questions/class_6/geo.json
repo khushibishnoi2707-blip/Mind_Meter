@@ -1,27 +1,27 @@
 [
   {
     "question": "Which layer of the Earth lies just below the crust?",
-    "options": ["Mantle", "Core", "Lithosphere", "Atmosphere"],
+    "options": ["Core", "Mantle", "Atmosphere", "Lithosphere"],
     "answer": "Mantle"
   },
   {
     "question": "Which continent has no permanent human population?",
-    "options": ["Antarctica", "Asia", "Europe", "Africa"],
+    "options": ["Europe", "Antarctica", "Asia", "Africa"],
     "answer": "Antarctica"
   },
   {
     "question": "What is a delta?",
-    "options": ["A fan-shaped area where a river meets the sea", "A mountain top", "A valley between hills", "A dried-up lake"],
+    "options": ["A valley between hills", "A dried-up lake", "A fan-shaped area where a river meets the sea", "A mountain top"],
     "answer": "A fan-shaped area where a river meets the sea"
   },
   {
     "question": "Which of the following is a renewable natural resource?",
-    "options": ["Solar energy", "Coal", "Petroleum", "Natural gas"],
+    "options": ["Petroleum", "Solar energy", "Natural gas", "Coal"],
     "answer": "Solar energy"
   },
   {
     "question": "What causes day and night on Earth?",
-    "options": ["Rotation of the Earth", "Revolution around the Sun", "Moon’s orbit", "Seasonal change"],
+    "options": ["Moon’s orbit", "Revolution around the Sun", "Rotation of the Earth", "Seasonal change"],
     "answer": "Rotation of the Earth"
   }
 ]
