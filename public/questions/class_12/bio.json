@@ -1,27 +1,27 @@
 [
   {
     "question": "Which part of the brain controls balance?",
-    "options": ["Cerebellum", "Medulla", "Cerebrum", "Pons"],
+    "options": ["Medulla", "Cerebellum", "Pons", "Cerebrum"],
     "answer": "Cerebellum"
   },
   {
     "question": "Which plant hormone promotes cell elongation?",
-    "options": ["Auxin", "Cytokinin", "Gibberellin", "Abscisic acid"],
+    "options": ["Auxin", "Gibberellin", "Abscisic acid", "Cytokinin"],
     "answer": "Auxin"
   },
   {
     "question": "Mendel’s law of segregation is based on:",
-    "options": ["Monohybrid cross", "Dihybrid cross", "Incomplete dominance", "Codominance"],
+    "options": ["Dihybrid cross", "Codominance", "Monohybrid cross", "Incomplete dominance"],
     "answer": "Monohybrid cross"
   },
   {
     "question": "Which of the following is a vestigial organ in humans?",
-    "options": ["Appendix", "Liver", "Heart", "Lung"],
+    "options": ["Appendix", "Lung", "Heart", "Liver"],
     "answer": "Appendix"
   },
   {
     "question": "Which RNA carries amino acids to the ribosomes?",
-    "options": ["tRNA", "mRNA", "rRNA", "nRNA"],
+    "options": ["mRNA", "tRNA", "rRNA", "nRNA"],
     "answer": "tRNA"
   }
 ]
