@@ -1,27 +1,27 @@
 [
   {
     "question": "Which of these is a landform?",
-    "options": ["Mountain", "Car", "Air", "Cloud"],
+    "options": ["Cloud", "Mountain", "Car", "Air"],
     "answer": "Mountain"
   },
   {
     "question": "Which is the largest continent?",
-    "options": ["Asia", "Africa", "Europe", "Australia"],
+    "options": ["Europe", "Asia", "Australia", "Africa"],
     "answer": "Asia"
   },
   {
     "question": "What is the imaginary line around the middle of the Earth called?",
-    "options": ["Equator", "Longitude", "Prime Meridian", "Tropic"],
+    "options": ["Equator", "Prime Meridian", "Longitude", "Tropic"],
     "answer": "Equator"
   },
   {
     "question": "Which of these is NOT a cardinal direction?",
-    "options": ["Up", "North", "East", "West"],
+    "options": ["Up", "West", "East", "North"],
     "answer": "Up"
   },
   {
     "question": "Which country is also a continent?",
-    "options": ["Australia", "India", "Brazil", "Russia"],
+    "options": ["Australia", "Brazil", "India", "Russia"],
     "answer": "Australia"
   }
 ]
