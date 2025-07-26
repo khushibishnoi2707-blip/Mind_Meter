@@ -1,27 +1,27 @@
 [
   {
     "question": "What is the value of (a + b)²?",
-    "options": ["a² + 2ab + b²", "a² - 2ab + b²", "a² + ab + b²", "a² + b²"],
+    "options": ["a² + b²", "a² + 2ab + b²", "a² - 2ab + b²", "a² + ab + b²"],
     "answer": "a² + 2ab + b²"
   },
   {
     "question": "Find the volume of a cube with side 7 cm.",
-    "options": ["343 cm³", "49 cm³", "147 cm³", "294 cm³"],
+    "options": ["49 cm³", "147 cm³", "294 cm³", "343 cm³"],
     "answer": "343 cm³"
   },
   {
     "question": "Find the distance between points (3, 4) and (0, 0).",
-    "options": ["5", "7", "6", "4"],
+    "options": ["7", "5", "6", "4"],
     "answer": "5"
   },
   {
     "question": "Find the area of a circle with radius 14 cm. (Take π = 22/7)",
-    "options": ["616 cm²", "308 cm²", "154 cm²", "484 cm²"],
+    "options": ["154 cm²", "616 cm²", "484 cm²", "308 cm²"],
     "answer": "616 cm²"
   },
   {
     "question": "Factorize: x² + 5x + 6",
-    "options": ["(x + 2)(x + 3)", "(x - 2)(x + 3)", "(x + 1)(x + 6)", "(x + 4)(x + 1)"],
+    "options": ["(x + 4)(x + 1)", "(x + 2)(x + 3)", "(x - 2)(x + 3)", "(x + 1)(x + 6)"],
     "answer": "(x + 2)(x + 3)"
   }
 ]
