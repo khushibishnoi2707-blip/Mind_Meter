@@ -1,27 +1,27 @@
 [
   {
     "question": "Which of these is a liquid?",
-    "options": ["Milk", "Paper", "Stone", "Plastic"],
+    "options": ["Stone", "Plastic", "Milk", "Paper"],
     "answer": "Milk"
   },
   {
     "question": "Water turns into ice when it is:",
-    "options": ["Frozen", "Heated", "Mixed", "Poured"],
+    "options": ["Frozen", "Mixed", "Heated", "Poured"],
     "answer": "Frozen"
   },
   {
     "question": "Which object will float in water?",
-    "options": ["Plastic ball", "Stone", "Iron nail", "Brick"],
+    "options": ["Plastic ball", "Brick", "Stone", "Iron nail"],
     "answer": "Plastic ball"
   },
   {
     "question": "What happens to water when we heat it?",
-    "options": ["It evaporates", "It freezes", "It becomes solid", "It disappears forever"],
+    "options": ["It freezes", "It evaporates", "It disappears forever", "It becomes solid"],
     "answer": "It evaporates"
   },
   {
     "question": "Which one is used to clean clothes?",
-    "options": ["Detergent", "Oil", "Sand", "Salt"],
+    "options": ["Oil", "Detergent", "Sand", "Salt"],
     "answer": "Detergent"
   }
 ]
