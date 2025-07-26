@@ -1,27 +1,27 @@
 [
   {
     "question": "What is the SI unit of temperature?",
-    "options": ["Kelvin", "Celsius", "Fahrenheit", "Degree"],
+    "options": ["Degree", "Kelvin", "Fahrenheit", "Celsius"],
     "answer": "Kelvin"
   },
   {
     "question": "In which year was the United Nations formed?",
-    "options": ["1945", "1939", "1947", "1950"],
+    "options": ["1950", "1947", "1939", "1945"],
     "answer": "1945"
   },
   {
     "question": "Who discovered the X-ray?",
-    "options": ["Wilhelm Roentgen", "Marie Curie", "James Watt", "Newton"],
+    "options": ["Wilhelm Roentgen", "Newton", "Marie Curie", "James Watt"],
     "answer": "Wilhelm Roentgen"
   },
   {
     "question": "Which country gifted the Statue of Liberty to the USA?",
-    "options": ["France", "England", "Spain", "Germany"],
+    "options": ["England", "France", "Germany", "Spain"],
     "answer": "France"
   },
   {
     "question": "What is the capital of Australia?",
-    "options": ["Canberra", "Sydney", "Melbourne", "Brisbane"],
+    "options": ["Sydney", "Canberra", "Melbourne", "Brisbane"],
     "answer": "Canberra"
   }
 ]
