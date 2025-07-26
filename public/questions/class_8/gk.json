@@ -1,27 +1,27 @@
 [
   {
     "question": "Who was the first President of independent India?",
-    "options": ["Dr. Rajendra Prasad", "Nehru", "Sardar Patel", "Dr. Ambedkar"],
+    "options": ["Dr. Ambedkar", "Sardar Patel", "Dr. Rajendra Prasad", "Nehru"],
     "answer": "Dr. Rajendra Prasad"
   },
   {
     "question": "Which is the highest mountain peak in the world?",
-    "options": ["Mount Everest", "K2", "Kanchenjunga", "Annapurna"],
+    "options": ["Mount Everest", "Annapurna", "Kanchenjunga", "K2"],
     "answer": "Mount Everest"
   },
   {
     "question": "What is the full form of DNA?",
-    "options": ["Deoxyribonucleic Acid", "Dinucleic Acid", "Double Helix Acid", "None of these"],
+    "options": ["Double Helix Acid", "Dinucleic Acid", "Deoxyribonucleic Acid", "None of these"],
     "answer": "Deoxyribonucleic Acid"
   },
   {
     "question": "Who is known as the Missile Man of India?",
-    "options": ["Dr. A.P.J. Abdul Kalam", "C.V. Raman", "Kalam Azad", "Vikram Sarabhai"],
+    "options": ["Dr. A.P.J. Abdul Kalam", "Vikram Sarabhai", "Kalam Azad", "C.V. Raman"],
     "answer": "Dr. A.P.J. Abdul Kalam"
   },
   {
     "question": "Which planet has rings around it?",
-    "options": ["Saturn", "Venus", "Jupiter", "Mars"],
+    "options": ["Jupiter", "Venus", "Saturn", "Mars"],
     "answer": "Saturn"
   }
 ]
