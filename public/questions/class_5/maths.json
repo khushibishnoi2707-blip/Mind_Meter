@@ -1,27 +1,27 @@
 [
   {
     "question": "What is the LCM of 6 and 8?",
-    "options": ["24", "48", "12", "18"],
+    "options": ["12", "18", "24", "48"],
     "answer": "24"
   },
   {
     "question": "What is 3/4 of 100?",
-    "options": ["75", "80", "60", "90"],
+    "options": ["75", "90", "60", "80"],
     "answer": "75"
   },
   {
     "question": "What is the area of a rectangle with length 8 cm and width 6 cm?",
-    "options": ["48 cm²", "56 cm²", "42 cm²", "50 cm²"],
+    "options": ["50 cm²", "42 cm²", "56 cm²", "48 cm²"],
     "answer": "48 cm²"
   },
   {
     "question": "What is the perimeter of a square of side 9 cm?",
-    "options": ["36 cm", "18 cm", "27 cm", "45 cm"],
+    "options": ["18 cm", "45 cm", "36 cm", "27 cm"],
     "answer": "36 cm"
   },
   {
     "question": "Which of these is a prime number?",
-    "options": ["17", "20", "15", "12"],
+    "options": ["15", "17", "12", "20"],
     "answer": "17"
   }
 ]
