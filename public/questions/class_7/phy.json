@@ -1,27 +1,27 @@
 [
   {
     "question": "Which device converts electrical energy into mechanical energy?",
-    "options": ["Electric motor", "Battery", "Fan", "Switch"],
+    "options": ["Fan", "Electric motor", "Battery", "Switch"],
     "answer": "Electric motor"
   },
   {
     "question": "What is the speed of light in vacuum?",
-    "options": ["3 × 10⁸ m/s", "3 × 10⁶ m/s", "3000 m/s", "3 × 10⁴ m/s"],
+    "options": ["3 × 10⁴ m/s", "3000 m/s", "3 × 10⁸ m/s", "3 × 10⁶ m/s"],
     "answer": "3 × 10⁸ m/s"
   },
   {
     "question": "What causes lightning during storms?",
-    "options": ["Electric discharge", "Friction", "Rainfall", "Magnetism"],
+    "options": ["Friction", "Electric discharge", "Magnetism", "Rainfall"],
     "answer": "Electric discharge"
   },
   {
     "question": "What instrument is used to detect electric current?",
-    "options": ["Galvanometer", "Ammeter", "Voltmeter", "Thermometer"],
+    "options": ["Thermometer", "Voltmeter", "Galvanometer", "Ammeter"],
     "answer": "Galvanometer"
   },
   {
     "question": "What type of mirror is used in cars for rearview?",
-    "options": ["Convex", "Concave", "Plane", "None"],
+    "options": ["Concave", "None", "Convex", "Plane"],
     "answer": "Convex"
   }
 ]
