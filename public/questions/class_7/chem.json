@@ -1,27 +1,27 @@
 [
   {
     "question": "Which of these is a base?",
-    "options": ["Sodium hydroxide", "Hydrochloric acid", "Citric acid", "Vinegar"],
+    "options": ["Hydrochloric acid", "Citric acid", "Sodium hydroxide", "Vinegar"],
     "answer": "Sodium hydroxide"
   },
   {
     "question": "Litmus turns red in:",
-    "options": ["Acid", "Base", "Salt", "Water"],
+    "options": ["Salt", "Acid", "Base", "Water"],
     "answer": "Acid"
   },
   {
     "question": "What is the chemical formula for water?",
-    "options": ["H2O", "O2", "CO2", "NaCl"],
+    "options": ["NaCl", "O2", "H2O", "CO2"],
     "answer": "H2O"
   },
   {
     "question": "The process of depositing a layer of zinc on iron is called:",
-    "options": ["Galvanization", "Corrosion", "Rusting", "Welding"],
+    "options": ["Corrosion", "Welding", "Galvanization", "Rusting"],
     "answer": "Galvanization"
   },
   {
     "question": "What is the nature of soap?",
-    "options": ["Basic", "Acidic", "Neutral", "Salty"],
+    "options": ["Basic", "Neutral", "Salty", "Acidic"],
     "answer": "Basic"
   }
 ]
