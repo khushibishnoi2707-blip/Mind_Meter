@@ -1,27 +1,27 @@
 [
   {
     "question": "Which one is not a type of cyber attack?",
-    "options": ["Firewall", "Phishing", "Malware", "Ransomware"],
+    "options": ["Firewall", "Malware", "Phishing", "Ransomware"],
     "answer": "Firewall"
   },
   {
     "question": "Which of the following is a database management system?",
-    "options": ["MySQL", "Photoshop", "PowerPoint", "Chrome"],
+    "options": ["PowerPoint", "MySQL", "Photoshop", "Chrome"],
     "answer": "MySQL"
   },
   {
     "question": "Which device works at the data link layer of OSI model?",
-    "options": ["Switch", "Router", "Modem", "Hub"],
+    "options": ["Modem", "Switch", "Router", "Hub"],
     "answer": "Switch"
   },
   {
     "question": "What does GUI stand for?",
-    "options": ["Graphical User Interface", "Global Utility Interface", "General Utility Integration", "Graph Use Index"],
+    "options": ["General Utility Integration", "Global Utility Interface", "Graphical User Interface", "Graph Use Index"],
     "answer": "Graphical User Interface"
   },
   {
     "question": "Which of the following is not a type of network topology?",
-    "options": ["Circle", "Star", "Bus", "Ring"],
+    "options": ["Ring", "Circle", "Bus", "Star"],
     "answer": "Circle"
   }
 ]
