@@ -1,37 +1,37 @@
 [
   {
     "question": "What type of sentence is this: 'Do your homework now.'?",
-    "options": ["Imperative", "Declarative", "Interrogative", "Exclamatory"],
+    "options": ["Interrogative", "Imperative", "Exclamatory", "Declarative"],
     "answer": "Imperative"
   },
   {
     "question": "Identify the figure of speech: 'Time is a thief.'",
-    "options": ["Metaphor", "Simile", "Personification", "Hyperbole"],
+    "options": ["Personification", "Metaphor", "Hyperbole", "Simile"],
     "answer": "Metaphor"
   },
   {
     "question": "Choose the correctly punctuated sentence:",
     "options": [
-      "She said, 'I am coming.'",
       "She said 'I am coming'.",
-      "She said I am coming.",
-      "'She said' I am coming."
+      "'She said' I am coming.",
+      "She said, 'I am coming.'",
+      "She said I am coming."
     ],
     "answer": "She said, 'I am coming.'"
   },
   {
     "question": "What is the tense of: 'He has been working since morning.'?",
     "options": [
-      "Present perfect continuous",
-      "Present perfect",
       "Past continuous",
-      "Future perfect"
+      "Future perfect",
+      "Present perfect continuous",
+      "Present perfect"
     ],
     "answer": "Present perfect continuous"
   },
   {
     "question": "What is a synonym for 'intelligent'?",
-    "options": ["Clever", "Dull", "Lazy", "Careless"],
+    "options": ["Dull", "Lazy", "Clever", "Careless"],
     "answer": "Clever"
   }
 ]
