@@ -1,27 +1,27 @@
 [
   {
     "question": "Which device is used to print on paper?",
-    "options": ["Printer", "Monitor", "CPU", "Mouse"],
+    "options": ["CPU", "Printer", "Monitor", "Mouse"],
     "answer": "Printer"
   },
   {
     "question": "What does CPU stand for?",
-    "options": ["Central Processing Unit", "Computer Power Unit", "Core Print Unit", "Central Port Utility"],
+    "options": ["Core Print Unit", "Computer Power Unit", "Central Processing Unit", "Central Port Utility"],
     "answer": "Central Processing Unit"
   },
   {
     "question": "Which device stores data permanently?",
-    "options": ["Hard disk", "RAM", "Keyboard", "Monitor"],
+    "options": ["Hard disk", "Monitor", "Keyboard", "RAM"],
     "answer": "Hard disk"
   },
   {
     "question": "Which device is used to record your voice?",
-    "options": ["Microphone", "Speaker", "Mouse", "Scanner"],
+    "options": ["Mouse", "Microphone", "Scanner", "Speaker"],
     "answer": "Microphone"
   },
   {
     "question": "Which is a storage device?",
-    "options": ["Pen drive", "Monitor", "Keyboard", "CPU"],
+    "options": ["Pen drive", "CPU", "Keyboard", "Monitor"],
     "answer": "Pen drive"
   }
 ]
