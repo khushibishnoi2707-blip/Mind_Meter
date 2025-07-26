@@ -1,27 +1,27 @@
 [
   {
     "question": "What is the derivative of sin(x)?",
-    "options": ["cos(x)", "-cos(x)", "sin(x)", "-sin(x)"],
+    "options": ["-cos(x)", "cos(x)", "-sin(x)", "sin(x)"],
     "answer": "cos(x)"
   },
   {
     "question": "Evaluate ∫ x dx",
-    "options": ["x²/2 + C", "x² + C", "x + C", "1/x + C"],
+    "options": ["x² + C", "x²/2 + C", "1/x + C", "x + C"],
     "answer": "x²/2 + C"
   },
   {
     "question": "Find the matrix product: [1 2] × [3; 4]",
-    "options": ["11", "10", "12", "14"],
+    "options": ["12", "11", "14", "10"],
     "answer": "11"
   },
   {
     "question": "Find the value of the determinant: |1 2| |3 4|",
-    "options": ["-2", "2", "0", "1"],
+    "options": ["0", "-2", "2", "1"],
     "answer": "-2"
   },
   {
     "question": "If A and B are events, then P(A ∪ B) = ?",
-    "options": ["P(A) + P(B) - P(A ∩ B)", "P(A) × P(B)", "P(A) + P(B)", "P(A ∩ B)"],
+    "options": ["P(A) + P(B) - P(A ∩ B)", "P(A) + P(B)", "P(A) × P(B)", "P(A ∩ B)"],
     "answer": "P(A) + P(B) - P(A ∩ B)"
   }
 ]
