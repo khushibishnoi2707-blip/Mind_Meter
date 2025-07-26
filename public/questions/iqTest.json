@@ -1,0 +1,92 @@
+[
+  {
+    "question": "Which item best completes the group: Apple, Banana, Mango, ?",
+    "options": [
+      {"text": "Orange", "score": 8},
+      {"text": "Guava", "score": 3},
+      {"text": "Tomato", "score": 4},
+      {"text": "Grapes", "score": 10}
+    ]
+  },
+  {
+    "question": "If 'Sky' relates to 'Blue', then 'Grass' relates to __",
+    "options": [
+      {"text": "Nature", "score": 5},
+      {"text": "Soil", "score": 3},
+      {"text": "Green", "score": 10},
+      {"text": "Lawn", "score": 6}
+    ]
+  },
+  {
+    "question": "What comes next in the sequence: 2, 4, 8, 16, ?",
+    "options": [
+      {"text": "24", "score": 3},
+      {"text": "32", "score": 9},
+      {"text": "30", "score": 2},
+      {"text": "36", "score": 10}
+    ]
+  },
+  {
+    "question": "Which doesn't belong in the group? Dog, Cat, Cow, Tiger",
+    "options": [
+      {"text": "Cat", "score": 6},
+      {"text": "Tiger", "score": 10},
+      {"text": "Dog", "score": 3},
+      {"text": "Cow", "score": 5}
+    ]
+  },
+  {
+    "question": "Complete the analogy: Cold is to Ice as Hot is to __",
+    "options": [
+      {"text": "Sun", "score": 6},
+      {"text": "Steam", "score": 8},
+      {"text": "Burn", "score": 4},
+      {"text": "Fire", "score": 10}
+    ]
+  },
+  {
+    "question": "Brain is to Thinking as Heart is to __",
+    "options": [
+      {"text": "Feeling", "score": 10},
+      {"text": "Beat", "score": 4},
+      {"text": "Blood", "score": 7},
+      {"text": "Emotion", "score": 6}
+    ]
+  },
+  {
+    "question": "Which is the odd one out?",
+    "options": [
+      {"text": "Cube", "score": 3},
+      {"text": "Triangle", "score": 5},
+      {"text": "Circle", "score": 6},
+      {"text": "Square", "score": 10}
+    ]
+  },
+  {
+    "question": "Which action is most closely associated with a 'Clock'?",
+    "options": [
+      {"text": "Watch", "score": 6},
+      {"text": "Rotate", "score": 3},
+      {"text": "Tick", "score": 10},
+      {"text": "Time", "score": 8}
+    ]
+  },
+  {
+    "question": "Arrange the following from least to most in quantity: Sip, Gulp, Drop, Bottle",
+    "options": [
+      {"text": "Drop < Gulp < Sip < Bottle", "score": 6},
+      {"text": "Sip < Bottle < Drop < Gulp", "score": 3},
+      {"text": "Drop < Sip < Gulp < Bottle", "score": 10},
+      {"text": "Gulp < Drop < Sip < Bottle", "score": 4}
+    ]
+  },
+  {
+    "question": "Which tool is most essential for a writer?",
+    "options": [
+      {"text": "Laptop", "score": 8},
+      {"text": "Pen", "score": 10},
+      {"text": "Idea", "score": 6},
+      {"text": "Paper", "score": 4}
+    ]
+  }
+]
