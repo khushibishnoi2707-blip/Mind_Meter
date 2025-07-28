@@ -1,30 +1,30 @@
 import MainMenuScene from './scenes/MainMenuScene.js';
 import SubjectSelectionScene from './scenes/SubjectSelectionScene.js';
-import LevelSelectionScene from './scenes/LevelSelectionScene.js';
 import GameplayScene from './scenes/GameplayScene.js';
 import OptionSelectionScene from './scenes/OptionSelectionScene.js';
 import IQQuestionScene from './scenes/IQQuestionScene.js';
+import ResultScene from './scenes/ResultScene.js';
 
 const config = {
   type: Phaser.AUTO,
-  width: 1920,
-  height: 1080,
+  width: window.innerWidth,
+  height: window.innerHeight,
   scene: [
     MainMenuScene,
     SubjectSelectionScene,
-    LevelSelectionScene,
     GameplayScene,
     OptionSelectionScene,
-    IQQuestionScene
+    IQQuestionScene,
+    ResultScene,
   ],
   audio: {
     disableWebAudio: false
   },
   disableVisibilityChange: true,
   scale: {
-    mode: Phaser.Scale.ENVELOP,
-    autoCenter: Phaser.Scale.CENTER_BOTH
-  }
+    mode: Phaser.Scale.RESIZE,
+    autoCenter: Phaser.Scale.CENTER_BOTH,
+  }  
 };
 
 new Phaser.Game(config);

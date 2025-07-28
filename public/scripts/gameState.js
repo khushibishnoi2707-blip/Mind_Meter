@@ -49,6 +49,26 @@ class GameState {
     this.progress = {};
     localStorage.removeItem(STORAGE_KEY);
   }
+
+  getProgress(subject) {
+    if (!this.progress[subject]) {
+      return [];
+    }
+    return this.progress[subject]
+      .map((done, idx) => done ? idx + 1 : null)
+      .filter(level => level !== null);
+  }
+
+  getNextLevel(subject) {
+    if (!this.progress[subject]) return 1;
+
+    for (let i = 0; i < 12; i++) {
+      if (!this.progress[subject][i]) {
+        return i + 1;
+      }
+    }
+    return null; // all levels complete
+  }
 }
 
 const gameState = new GameState();

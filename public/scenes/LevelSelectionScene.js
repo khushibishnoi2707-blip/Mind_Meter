@@ -24,7 +24,7 @@ export default class LevelSelectionScene extends Phaser.Scene {
     
 
     // Music toggle (🎵)
-    const muteButton = this.add.text(35, 35, this.sound.mute ? '🔇' : '🎵', {
+    const muteButton = this.add.text(15, 15, this.sound.mute ? '🔇' : '🎵', {
       fontSize: '32px',
       fill: '#ffffff',
       backgroundColor: '#00000088',

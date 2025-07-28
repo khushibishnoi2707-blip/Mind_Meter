@@ -4,16 +4,16 @@ export default class OptionSelectionScene extends Phaser.Scene {
     }
   
     preload() {
-      this.load.image('bg', 'assets/background.png'); // Optional: your background
+      this.load.image('bg', 'assets/background.png'); 
     }
   
     create() {
       const { width, height } = this.sys.game.config;
   
-      // Background
+
       this.add.image(width / 2, height / 2, 'bg').setDisplaySize(width, height);
   
-      // Title
+
       this.add.text(width / 2, 120, 'Select Your Challenge Mode', {
         font: '52px Arial Black',
         fill: '#ffffff',
@@ -21,17 +21,17 @@ export default class OptionSelectionScene extends Phaser.Scene {
         strokeThickness: 4
       }).setOrigin(0.5);
   
-      // --- Button: Are You Smarter Than a Grade? ---
-      const smarterButton = this.add.rectangle(width / 2, 350, 600, 90, 0xffffff)
+      // school test button
+      const smarterButton = this.add.rectangle(width / 2, 350, 400, 90, 0xffffff)
         .setStrokeStyle(4, 0x000000)
         .setInteractive({ useHandCursor: true });
-      const smarterText = this.add.text(width / 2, 350, 'Are You Smarter Than a Grade?', {
+      const smarterText = this.add.text(width / 2, 350, 'Grade test', {
         font: '28px Arial',
         fill: '#000000',
         fontStyle: 'bold'
       }).setOrigin(0.5);
   
-      // --- Button: Check Your IQ ---
+      // iq test button
       const iqButton = this.add.rectangle(width / 2, 500, 400, 90, 0xffffff)
         .setStrokeStyle(4, 0x000000)
         .setInteractive({ useHandCursor: true });
@@ -41,7 +41,23 @@ export default class OptionSelectionScene extends Phaser.Scene {
         fontStyle: 'bold'
       }).setOrigin(0.5);
   
-      // --- Hover Effects ---
+      //mute button
+      const muteButton = this.add.text(15, 15, this.sound.mute ? '🔇' : '🎵', {
+        fontSize: '32px',
+        fill: '#ffffff',
+        backgroundColor: '#00000088',
+        padding: { left: 10, right: 10, top: 10, bottom: 10 }
+      })
+      .setInteractive({ useHandCursor: true })
+      .setScrollFactor?.(0)
+      .setDepth(100); 
+      
+      muteButton.on('pointerdown', () => {
+        this.sound.mute = !this.sound.mute;
+        muteButton.setText(this.sound.mute ? '🔇' : '🎵');
+      });
+
+
       const hoverIn = btn => btn.setFillStyle(0xeeeeee);
       const hoverOut = btn => btn.setFillStyle(0xffffff);
   
@@ -50,9 +66,9 @@ export default class OptionSelectionScene extends Phaser.Scene {
       iqButton.on('pointerover', () => hoverIn(iqButton));
       iqButton.on('pointerout', () => hoverOut(iqButton));
   
-      // --- Click Actions ---
+ 
       smarterButton.on('pointerdown', () => {
-        this.scene.start('SubjectSelectionScene'); // updated as per your flow
+        this.scene.start('SubjectSelectionScene'); 
       });
   
       iqButton.on('pointerdown', () => {
