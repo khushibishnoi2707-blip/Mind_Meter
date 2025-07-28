@@ -170,6 +170,19 @@ export default class SubjectSelectionScene extends Phaser.Scene {
         noBtn.destroy();
       });
     });
+    //back button
+    const back = this.add.text(60, height * 0.12, '← Back', {
+      fontSize: '26px',
+      fill: '#ffffff',
+      fontFamily: 'Special Elite',
+      backgroundColor: '#00000066',
+      padding: { left: 20, right: 20, top: 10, bottom: 10 }
+    }).setOrigin(0, 0.5).setInteractive({ useHandCursor: true });
+
+    back.on('pointerdown', () => {
+      this.scene.start('OptionSelectionScene');
+    });
+    
   }
 
   showPopup(message) {
