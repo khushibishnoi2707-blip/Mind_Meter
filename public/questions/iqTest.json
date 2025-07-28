@@ -88,5 +88,275 @@
       {"text": "Idea", "score": 6},
       {"text": "Paper", "score": 4}
     ]
+  },
+  {
+    "question": "What comes next in the series: 3, 6, 9, 12, ?",
+    "options": [
+      {"text": "14", "score": 2},
+      {"text": "15", "score": 10},
+      {"text": "18", "score": 4},
+      {"text": "13", "score": 1}
+    ]
+  },
+  {
+    "question": "Complete the analogy: Bird is to Sky as Fish is to __",
+    "options": [
+      {"text": "Fly", "score": 2},
+      {"text": "Water", "score": 10},
+      {"text": "Swim", "score": 6},
+      {"text": "Ocean", "score": 7}
+    ]
+  },
+  {
+    "question": "Which is the odd one out? Guitar, Violin, Drum, Flute",
+    "options": [
+      {"text": "Guitar", "score": 4},
+      {"text": "Violin", "score": 3},
+      {"text": "Drum", "score": 10},
+      {"text": "Flute", "score": 5}
+    ]
+  },
+  {
+    "question": "Which item best completes the group: Monday, Tuesday, Thursday, ?",
+    "options": [
+      {"text": "Friday", "score": 8},
+      {"text": "Sunday", "score": 5},
+      {"text": "Wednesday", "score": 10},
+      {"text": "Saturday", "score": 4}
+    ]
+  },
+  {
+    "question": "Sun is to Day as Moon is to __",
+    "options": [
+      {"text": "Evening", "score": 6},
+      {"text": "Night", "score": 10},
+      {"text": "Star", "score": 4},
+      {"text": "Light", "score": 3}
+    ]
+  },
+  {
+    "question": "Which number logically follows: 5, 10, 20, 40, ?",
+    "options": [
+      {"text": "60", "score": 4},
+      {"text": "80", "score": 10},
+      {"text": "100", "score": 6},
+      {"text": "70", "score": 3}
+    ]
+  },
+  {
+    "question": "Which word does not belong? Pencil, Brush, Pen, Notebook",
+    "options": [
+      {"text": "Pen", "score": 5},
+      {"text": "Brush", "score": 6},
+      {"text": "Notebook", "score": 10},
+      {"text": "Pencil", "score": 3}
+    ]
+  },
+  {
+    "question": "Which shape has no corners?",
+    "options": [
+      {"text": "Rectangle", "score": 2},
+      {"text": "Triangle", "score": 3},
+      {"text": "Circle", "score": 10},
+      {"text": "Square", "score": 1}
+    ]
+  },
+  {
+    "question": "What comes next: 1, 4, 9, 16, ?",
+    "options": [
+      {"text": "20", "score": 4},
+      {"text": "25", "score": 10},
+      {"text": "24", "score": 6},
+      {"text": "21", "score": 3}
+    ]
+  },
+  {
+    "question": "Which is the odd one out? Knee, Foot, Hand, Toe",
+    "options": [
+      {"text": "Knee", "score": 3},
+      {"text": "Foot", "score": 5},
+      {"text": "Hand", "score": 10},
+      {"text": "Toe", "score": 4}
+    ]
+  },
+  {
+    "question": "Which one is not a color?",
+    "options": [
+      {"text": "Violet", "score": 4},
+      {"text": "Cyan", "score": 6},
+      {"text": "Crimson", "score": 5},
+      {"text": "Marble", "score": 10}
+    ]
+  },
+  {
+    "question": "Which is most associated with reading?",
+    "options": [
+      {"text": "Light", "score": 4},
+      {"text": "Library", "score": 8},
+      {"text": "Book", "score": 10},
+      {"text": "Chair", "score": 3}
+    ]
+  },
+  {
+    "question": "Which word relates most to 'Growth'?",
+    "options": [
+      {"text": "Tall", "score": 5},
+      {"text": "Expand", "score": 10},
+      {"text": "Learn", "score": 6},
+      {"text": "Mature", "score": 8}
+    ]
+  },
+  {
+    "question": "Which animal is the odd one out? Eagle, Sparrow, Parrot, Bat",
+    "options": [
+      {"text": "Sparrow", "score": 3},
+      {"text": "Bat", "score": 10},
+      {"text": "Parrot", "score": 5},
+      {"text": "Eagle", "score": 4}
+    ]
+  },
+  {
+    "question": "Which comes next: A, C, E, G, ?",
+    "options": [
+      {"text": "I", "score": 10},
+      {"text": "J", "score": 6},
+      {"text": "K", "score": 4},
+      {"text": "H", "score": 3}
+    ]
+  },
+  {
+    "question": "What comes next in the series: 3, 6, 9, 12, ?",
+    "options": [
+      {"text": "14", "score": 2},
+      {"text": "15", "score": 10},
+      {"text": "18", "score": 4},
+      {"text": "13", "score": 1}
+    ]
+  },
+  {
+    "question": "Complete the analogy: Bird is to Sky as Fish is to __",
+    "options": [
+      {"text": "Fly", "score": 2},
+      {"text": "Water", "score": 10},
+      {"text": "Swim", "score": 6},
+      {"text": "Ocean", "score": 7}
+    ]
+  },
+  {
+    "question": "Which is the odd one out? Guitar, Violin, Drum, Flute",
+    "options": [
+      {"text": "Guitar", "score": 4},
+      {"text": "Violin", "score": 3},
+      {"text": "Drum", "score": 10},
+      {"text": "Flute", "score": 5}
+    ]
+  },
+  {
+    "question": "Which item best completes the group: Monday, Tuesday, Thursday, ?",
+    "options": [
+      {"text": "Friday", "score": 8},
+      {"text": "Sunday", "score": 5},
+      {"text": "Wednesday", "score": 10},
+      {"text": "Saturday", "score": 4}
+    ]
+  },
+  {
+    "question": "Sun is to Day as Moon is to __",
+    "options": [
+      {"text": "Evening", "score": 6},
+      {"text": "Night", "score": 10},
+      {"text": "Star", "score": 4},
+      {"text": "Light", "score": 3}
+    ]
+  },
+  {
+    "question": "Which number logically follows: 5, 10, 20, 40, ?",
+    "options": [
+      {"text": "60", "score": 4},
+      {"text": "80", "score": 10},
+      {"text": "100", "score": 6},
+      {"text": "70", "score": 3}
+    ]
+  },
+  {
+    "question": "Which word does not belong? Pencil, Brush, Pen, Notebook",
+    "options": [
+      {"text": "Pen", "score": 5},
+      {"text": "Brush", "score": 6},
+      {"text": "Notebook", "score": 10},
+      {"text": "Pencil", "score": 3}
+    ]
+  },
+  {
+    "question": "Which shape has no corners?",
+    "options": [
+      {"text": "Rectangle", "score": 2},
+      {"text": "Triangle", "score": 3},
+      {"text": "Circle", "score": 10},
+      {"text": "Square", "score": 1}
+    ]
+  },
+  {
+    "question": "What comes next: 1, 4, 9, 16, ?",
+    "options": [
+      {"text": "20", "score": 4},
+      {"text": "25", "score": 10},
+      {"text": "24", "score": 6},
+      {"text": "21", "score": 3}
+    ]
+  },
+  {
+    "question": "Which is the odd one out? Knee, Foot, Hand, Toe",
+    "options": [
+      {"text": "Knee", "score": 3},
+      {"text": "Foot", "score": 5},
+      {"text": "Hand", "score": 10},
+      {"text": "Toe", "score": 4}
+    ]
+  },
+  {
+    "question": "Which one is not a color?",
+    "options": [
+      {"text": "Violet", "score": 4},
+      {"text": "Cyan", "score": 6},
+      {"text": "Crimson", "score": 5},
+      {"text": "Marble", "score": 10}
+    ]
+  },
+  {
+    "question": "Which is most associated with reading?",
+    "options": [
+      {"text": "Light", "score": 4},
+      {"text": "Library", "score": 8},
+      {"text": "Book", "score": 10},
+      {"text": "Chair", "score": 3}
+    ]
+  },
+  {
+    "question": "Which word relates most to 'Growth'?",
+    "options": [
+      {"text": "Tall", "score": 5},
+      {"text": "Expand", "score": 10},
+      {"text": "Learn", "score": 6},
+      {"text": "Mature", "score": 8}
+    ]
+  },
+  {
+    "question": "Which animal is the odd one out? Eagle, Sparrow, Parrot, Bat",
+    "options": [
+      {"text": "Sparrow", "score": 3},
+      {"text": "Bat", "score": 10},
+      {"text": "Parrot", "score": 5},
+      {"text": "Eagle", "score": 4}
+    ]
+  },
+  {
+    "question": "Which comes next: A, C, E, G, ?",
+    "options": [
+      {"text": "I", "score": 10},
+      {"text": "J", "score": 6},
+      {"text": "K", "score": 4},
+      {"text": "H", "score": 3}
+    ]
   }
 ]

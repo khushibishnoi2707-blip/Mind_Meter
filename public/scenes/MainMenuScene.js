@@ -34,9 +34,24 @@ export default class MainMenuScene extends Phaser.Scene {
         bgMusic.play();
       }
     }
+    //mute button
 
+    const muteButton = this.add.text(width - 70, 15, this.sound.mute ? '🔇' : '🎵', {
+      fontSize: '34px',
+      fill: '#ffffff',
+      fontFamily: 'Arial'
+    })
+    .setOrigin(0, 0)
+    .setInteractive({ useHandCursor: true })
+    .setScrollFactor?.(0)
+    .setDepth(100);
+  
+    muteButton.on('pointerdown', () => {
+      this.sound.mute = !this.sound.mute;
+      muteButton.setText(this.sound.mute ? '🔇' : '🎵');
+    });
     // Title
-    const title = this.add.text(width / 2, height / 4, '🎓 LevelUp: Exam Hall Quest', {
+    const title = this.add.text(width / 2, height / 4, '🎓 Mind Meter: Exam Hall Quest', {
       fontSize: '64px',
       fill: '#ffffff',
       fontFamily: 'Arial Black',

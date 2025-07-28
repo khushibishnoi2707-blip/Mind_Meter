@@ -34,14 +34,15 @@ export default class SubjectSelectionScene extends Phaser.Scene {
       .setOrigin(0)
       .setDisplaySize(width, height);
 
-    // Music Toggle
-    const muteButton = this.add.text(15, 15, this.sound.mute ? '🔇' : '🎵', {
-      fontSize: '32px',
+    // mute button
+    const muteButton = this.add.text(width - 70, 15, this.sound.mute ? '🔇' : '🎵', {
+      fontSize: '34px',
       fill: '#ffffff',
-      backgroundColor: '#00000088',
-      padding: { left: 10, right: 10, top: 10, bottom: 10 }
+      fontFamily: 'Arial'
     })
+    .setOrigin(0, 0)
     .setInteractive({ useHandCursor: true })
+    .setScrollFactor?.(0)
     .setDepth(100);
 
     muteButton.on('pointerdown', () => {
@@ -68,7 +69,7 @@ export default class SubjectSelectionScene extends Phaser.Scene {
 
     const subjects = ['english', 'maths', 'bio', 'geo', 'it', 'gk', 'phy', 'chem'];
     const completedSubjects = JSON.parse(localStorage.getItem('completedSubjects') || '{}');
-    console.log('✅ Completed Subjects:', completedSubjects);
+    // console.log('✅ Completed Subjects:', completedSubjects);
 
     const allCompleted = subjects.every(sub => completedSubjects[sub]);
 
@@ -129,7 +130,7 @@ export default class SubjectSelectionScene extends Phaser.Scene {
       fontSize: '26px',
       fill: '#ff6666',
       backgroundColor: '#000000aa',
-      padding: { left: 12, right: 12, top: 6, bottom: 6 }
+      padding: { left: 12, right: 12, top: 9, bottom: 9 }
     }).setInteractive({ useHandCursor: true }).setOrigin(1, 1);
 
     resetButton.on('pointerdown', () => {
@@ -175,7 +176,7 @@ export default class SubjectSelectionScene extends Phaser.Scene {
       fontSize: '26px',
       fill: '#ffffff',
       fontFamily: 'Special Elite',
-      backgroundColor: '#00000066',
+      backgroundColor: '#000000ff',
       padding: { left: 20, right: 20, top: 10, bottom: 10 }
     }).setOrigin(0, 0.5).setInteractive({ useHandCursor: true });
 

@@ -42,15 +42,15 @@ export default class OptionSelectionScene extends Phaser.Scene {
       }).setOrigin(0.5);
   
       //mute button
-      const muteButton = this.add.text(15, 15, this.sound.mute ? '🔇' : '🎵', {
-        fontSize: '32px',
+      const muteButton = this.add.text(width - 70, 15, this.sound.mute ? '🔇' : '🎵', {
+        fontSize: '34px',
         fill: '#ffffff',
-        backgroundColor: '#00000088',
-        padding: { left: 10, right: 10, top: 10, bottom: 10 }
+        fontFamily: 'Arial'
       })
+      .setOrigin(0, 0)
       .setInteractive({ useHandCursor: true })
       .setScrollFactor?.(0)
-      .setDepth(100); 
+      .setDepth(100);
       
       muteButton.on('pointerdown', () => {
         this.sound.mute = !this.sound.mute;
@@ -72,7 +72,7 @@ export default class OptionSelectionScene extends Phaser.Scene {
       });
   
       iqButton.on('pointerdown', () => {
-        this.scene.start('IQQuestionScene');
+        this.scene.start('IQRulesScene');        
       });
     }
   }

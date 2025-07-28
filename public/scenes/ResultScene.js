@@ -8,7 +8,6 @@ export default class ResultScene extends Phaser.Scene {
 
       const { score, subject, level, isBossLevel } = data;
       const { width, height } = this.sys.game.config;
-      console.log("🧪 DEBUG – ResultScene data:", { score, subject, level, isBossLevel });
       const passed = isBossLevel ? score === 8 : score >= 10;
   
       // Add dark background

@@ -45,19 +45,19 @@ export default class GameplayScene extends Phaser.Scene {
     const isMusicMuted = this.registry.get('musicMuted');
     const isSfxMuted = this.registry.get('sfxMuted');
 
-    const muteButton = this.add.text(15, 15, this.sound.mute ? '🔇' : '🎵', {
-      fontSize: '32px',
+    const muteButton = this.add.text(width - 70, 15, this.sound.mute ? '🔇' : '🎵', {
+      fontSize: '34px',
       fill: '#ffffff',
-      backgroundColor: '#00000088',
-      padding: { left: 10, right: 10, top: 10, bottom: 10 }
+      fontFamily: 'Arial'
     })
+    .setOrigin(0, 0)
     .setInteractive({ useHandCursor: true })
-    .setScrollFactor?.(0) // if using camera scroll
-    .setDepth(100); // stay on top
+    .setScrollFactor?.(0)
+    .setDepth(100);
     
     muteButton.on('pointerdown', () => {
       this.sound.mute = !this.sound.mute;
-      muteButton.setText(this.sound.mute ? '🔇' : '🔊');
+      muteButton.setText(this.sound.mute ? '🔇' : '🎵');
     });
 
     this.classLabel = this.add.text(width / 2, height * 0.12, '', {
@@ -69,7 +69,6 @@ export default class GameplayScene extends Phaser.Scene {
     }).setOrigin(0.5);
     
     this.qm = new QuestionManager(subject, 1, isBoss);
-    await this.qm.loadQuestions();
     try {
       await this.qm.loadQuestions();
       this.qm.reset();
@@ -82,7 +81,7 @@ export default class GameplayScene extends Phaser.Scene {
     }
 
     this.currentQuestion = this.qm.getCurrentQuestion();
-    console.log("Loaded question object:", this.currentQuestion);
+    // console.log("Loaded question object:", this.currentQuestion);
     if (!this.currentQuestion) {
       console.warn('⚠ No question loaded');
       this.add.text(width / 2, height / 2, 'No questions available.', {
@@ -114,7 +113,7 @@ export default class GameplayScene extends Phaser.Scene {
       fontSize: '26px',
       fill: '#ffffff',
       fontFamily: 'Special Elite',
-      backgroundColor: '#00000066',
+      backgroundColor: '#000000ff',
       padding: { left: 20, right: 20, top: 10, bottom: 10 }
     }).setOrigin(0, 0.5).setInteractive({ useHandCursor: true });
 
@@ -127,9 +126,9 @@ export default class GameplayScene extends Phaser.Scene {
     this.questionText = this.add.text(width / 2, height * 0.30, '', {
       fontSize: '36px',
       fill: '#ffffff',
-      fontFamily: 'Special Elite',
+      fontFamily: 'Pencilant',
       stroke: '#ffffff',
-      strokeThickness: 2,
+      strokeThickness: 1,
       letterSpacing: 3,
       wordWrap: { width: 1200 }
     }).setOrigin(0.5);
@@ -162,12 +161,11 @@ export default class GameplayScene extends Phaser.Scene {
   createOptionButtons() {
     this.optionButtons.forEach(btn => btn.destroy());
     this.optionButtons = [];
-
     const { width, height } = this.sys.game.config;
     const optionStyle = {
       fontSize: '30px',
       fill: '#ffffff',
-      fontFamily: 'Special Elite',
+      fontFamily: 'Pencilant',
       backgroundColor: '#00000033',
       padding: { left: 20, right: 20, top: 10, bottom: 10 },
       stroke: '#ffffff',
@@ -233,8 +231,12 @@ export default class GameplayScene extends Phaser.Scene {
           .setVisible(true);
       }
     });
-  
+    this.input.setDefaultCursor('default');
+    this.input.mousePointer.reset();
+    
     this.startQuestionTimer();
+    this.enableOptionButtons(); 
+
   }
   
 
@@ -264,8 +266,9 @@ export default class GameplayScene extends Phaser.Scene {
   
 
   handleTimeUp() {
+    this.disableOptionButtons(); // prevent clicking after time is up
     this.showFeedback(false, true);
-
+  
     this.time.delayedCall(1000, () => {
       if (this.qm.hasNextQuestion()) {
         this.qm.nextQuestion();
@@ -275,10 +278,20 @@ export default class GameplayScene extends Phaser.Scene {
       }
     });
   }
+  
+  disableOptionButtons() {
+    this.optionButtons.forEach(btn => btn.disableInteractive());
+  }
+  
+  enableOptionButtons() {
+    this.optionButtons.forEach(btn => btn.setInteractive());
+  }
+  
 
   handleUserAnswer(selectedOption) {
     if (this.timerEvent) this.timerEvent.remove(false);
   
+    this.disableOptionButtons(); // 👈 prevent spamming
     const isCorrect = this.qm.checkAnswer(selectedOption);
     this.showFeedback(isCorrect);
   
@@ -286,7 +299,6 @@ export default class GameplayScene extends Phaser.Scene {
   
     this.time.delayedCall(1000, () => {
       if (gameState.isBoss && !isCorrect) {
-        // Fail immediately on wrong answer in boss level
         this.scene.start('SubjectSelectionScene');
       } else if (this.qm.hasNextQuestion()) {
         this.qm.nextQuestion();
@@ -295,9 +307,8 @@ export default class GameplayScene extends Phaser.Scene {
         this.endLevel();
       }
     });
-  }
+  }  
   
-
   showFeedback(isCorrect, timedOut = false) {
     const message = isCorrect
       ? '✅ Correct!'
@@ -338,7 +349,7 @@ export default class GameplayScene extends Phaser.Scene {
   endLevel() {
     const score = this.qm.getScore();
     gameState.setScore(score);
-    console.log('Score:', score, 'Level:', gameState.level, 'Subject:', gameState.subject);
+    // console.log('Score:', score, 'Level:', gameState.level, 'Subject:', gameState.subject);
     if (!gameState.isBoss) {
       gameState.updateProgress(gameState.subject, gameState.level);
     }

@@ -24,20 +24,16 @@ export default class LevelSelectionScene extends Phaser.Scene {
     
 
     // Music toggle (🎵)
-    const muteButton = this.add.text(15, 15, this.sound.mute ? '🔇' : '🎵', {
+    const muteButton = this.add.text(width - 15, 15, this.sound.mute ? '🔇' : '🎵', {
       fontSize: '32px',
       fill: '#ffffff',
-      backgroundColor: '#00000088',
+      backgroundColor: '#000000ff',
       padding: { left: 10, right: 10, top: 10, bottom: 10 }
     })
+    .setOrigin(1, 0) // right-aligned horizontally, top-aligned vertically
     .setInteractive({ useHandCursor: true })
-    .setScrollFactor?.(0) // if using camera scroll
-    .setDepth(100); // stay on top
-    
-    muteButton.on('pointerdown', () => {
-      this.sound.mute = !this.sound.mute;
-      muteButton.setText(this.sound.mute ? '🔇' : '🎵');
-    });
+    .setScrollFactor?.(0)
+    .setDepth(100);
 
     // ✅ Background
     this.add.image(0, 0, 'background')
