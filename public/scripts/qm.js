@@ -31,7 +31,7 @@ export default class QuestionManager {
       this.questions = [];
   
       for (const subject of subjects) {
-        const path = `/questions/class_12/${subject}.json`;
+        const path = `questions/class_12/${subject}.json`;
         // console.log("👑 Boss Level - loading from:", path);
   
         const response = await fetch(path);
@@ -47,7 +47,7 @@ export default class QuestionManager {
     }
     //console.log("Loading question from: ")
     for (let i = 1; i <= 12; i++) {
-      const path = `/questions/class_${i}/${normalizedSubject}.json`;
+      const path = `questions/class_${i}/${normalizedSubject}.json`;
       // console.log("🎓 Loading question from:", path);
   
       const response = await fetch(path);
@@ -70,7 +70,7 @@ export default class QuestionManager {
     const bossQuestions = [];
 
     for (const subject of subjects) {
-      const path = `/questions/class_${classNum}/${subject}.json`;
+      const path = `questions/class_${classNum}/${subject}.json`;
       // console.log("📦 Loading boss question from:", path);
 
       const response = await fetch(path);

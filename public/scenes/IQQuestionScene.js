@@ -13,8 +13,8 @@ export default class IQQuestionScene extends Phaser.Scene {
   }
 
   preload() {
-    this.load.image('iqBg', '/assets/iqTestbg.png');
-    this.load.json('iqTest', '/questions/iqTest.json');
+    this.load.image('iqBg', 'assets/iqTestbg.png');
+    this.load.json('iqTest', 'questions/iqTest.json');
   }
 
   async create() {

@@ -4,8 +4,8 @@ export default class IQRulesScene extends Phaser.Scene {
   }
 
   preload() {
-    this.load.image('iqBg', '/assets/iqTestbg.png');
-    this.load.image('whiteboard', '/assets/whiteboard.png');
+    this.load.image('iqBg', 'assets/iqTestbg.png');
+    this.load.image('whiteboard', 'assets/whiteboard.png');
   }
 
   create() {

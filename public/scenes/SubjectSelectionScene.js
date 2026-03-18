@@ -4,7 +4,7 @@ export default class SubjectSelectionScene extends Phaser.Scene {
   }
 
   preload() {
-    this.load.image('background', '/assets/background.png');
+    this.load.image('background', 'assets/background.png');
     this.load.audio('gameMusic', 'assets/menu-theme.mp3');
   }
 

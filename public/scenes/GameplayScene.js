@@ -20,10 +20,10 @@ export default class GameplayScene extends Phaser.Scene {
   }
 
   preload() {
-    this.load.image('background', '/assets/background.png');
-    this.load.image('blackboard', '/assets/blackboard.png');
-    this.load.audio('correctSound', '/assets/correct.mp3');
-    this.load.audio('wrongSound', '/assets/wrong.mp3');
+    this.load.image('background', 'assets/background.png');
+    this.load.image('blackboard', 'assets/blackboard.png');
+    this.load.audio('correctSound', 'assets/correct.mp3');
+    this.load.audio('wrongSound', 'assets/wrong.mp3');
 
   }
 
